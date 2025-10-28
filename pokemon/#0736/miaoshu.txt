@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-虫" style="background: #FFF; border-width: 1px;">虽然平时生活在土中，但由于会被咕咕挖出来，因此会聚集到电气宝可梦附近。
+紫: <td class="at-l roundy bd-虫" style="background: #FFF; border-width: 1px;">会吐出黏黏的丝缠住树枝，并摇摆身躯在树木之间轻巧地飞跃移动。

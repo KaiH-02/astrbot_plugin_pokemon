@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-冰" style="background: #FFF; border-width: 1px;">会从蹄子释放出强力的冷气。性格粗暴，只要是自己想要的东西，就会竭尽全力去抢夺。
+盾: <td class="at-l roundy bd-冰" style="background: #FFF; border-width: 1px;">拥有十分惊人的怪力。戴在脸上的冰之面罩硬度是钻石的１００倍。

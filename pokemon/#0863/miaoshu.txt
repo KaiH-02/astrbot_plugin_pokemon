@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-钢" style="background: #FFF; border-width: 1px;">有着十分好战的性格。头上像铁头盔一样的东西其实是它硬化后的体毛。
+盾: <td class="at-l roundy bd-钢" style="background: #FFF; border-width: 1px;">在日复一日的战斗中得以进化。进化的结果是那危险的指甲，留长后能当作短剑来用。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">投出坚硬的树果战斗。若是投球技术差的训练家来下指示，它不会听从。
+紫: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">老大会选出１０只外出狩猎，并把它们带回来的食物平均分配给群体中的伙伴。

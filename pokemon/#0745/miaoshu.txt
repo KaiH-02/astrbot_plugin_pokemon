@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-岩石" style="background: #FFF; border-width: 1px;">会用尖爪和利牙袭击猎物。只要是信赖的训练家所下的指令，它都会忠诚地听从。<small>（白昼的样子）</small><hr />会用岩石鬃毛斩断接近者。只要不合它意，那么就算是训练家的指示也不会顺从。<small>（黑夜的样子）</small><hr />虽然平时不会吼叫，但一旦进入战斗状态，就会毫不留情地将对手逼到绝境。<small>（黄昏的样子）</small>
+紫: <td class="at-l roundy bd-岩石" style="background: #FFF; border-width: 1px;">性情沉着冷静。会迅速地接近猎物，然后用鬃毛岩石将其击碎。<small>（白昼的样子）</small><hr />性情十分粗暴。只要是为了解决掉对手，就算会伤害到自己也无所谓。<small>（黑夜的样子）</small><hr />性情冷静又凶猛。据说这个样子的鬃岩狼人培育起来最费工夫。<small>（黄昏的样子）</small>

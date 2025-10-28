@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">被比钻石还坚硬的壳所包裹。不过内部却是超乎意料的柔软。
+紫: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">用贝壳夹击的时候，里面柔软的部分就会暴露出来，所以这也是孤注一掷的攻击方式。

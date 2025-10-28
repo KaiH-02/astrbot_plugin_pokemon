@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">被称为传说中的英雄。能够吸收金属，并将之转化为武器来战斗。<small>（百战勇者）</small><hr />用过去使用的兵器武装自己。即使是超极巨化宝可梦，也能以一剑将之拿下。<small>（剑之王）</small>
+盾: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">这只宝可梦被认为是沉睡已久的藏玛然特的姐姐，也有人认为它们之间是劲敌关系。<small>（百战勇者）</small><hr />能斩断世间万物，因此被称为妖精王之剑，让敌友都对其敬畏不已。<small>（剑之王）</small>

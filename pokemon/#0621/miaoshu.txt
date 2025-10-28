@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-龙" style="background: #FFF; border-width: 1px;">生活在地洞里。因为身体受凉就会无法动弹，所以日光浴必不可缺。
+盾: <td class="at-l roundy bd-龙" style="background: #FFF; border-width: 1px;">性情凶暴而狡猾。会把其他宝可梦挖出的巢穴抢来当做自己的住处。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-岩石" style="background: #FFF; border-width: 1px;">会倒挂在悬崖上等待猎物。但那会让它的血液倒流，因此等不了太长的时间。
+紫: <td class="at-l roundy bd-岩石" style="background: #FFF; border-width: 1px;">生活在陡峭的悬崖上。会通过侧步来闪避攻击，然后用钳子瞄准对手的要害。

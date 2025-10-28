@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">它似乎就是古老的探险记所提到的翼大王本尊。据记载，它曾用拳头击裂大地。<small>（完全形态）</small><hr />生态等详情全都不明。故勒顿这个名字是由发现它的博士命名而来。<small>（制限形态）</small>
+紫: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">虽然外观与摩托蜥相似，但却远比后者更为顽强凶暴。有关它的生态等信息一切未明。<small>（完全形态）</small><hr />与古老的书籍所记载的名为翼大王的生物有着相似的特征。<small>（制限形态）</small>

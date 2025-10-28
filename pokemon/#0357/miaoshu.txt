@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">栖息在热带丛林里。脖子上的果实甘甜可口。每年会结果２次。
+紫: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">平时总是吃同样的水果，以至于自己的喉咙上都结出了非常美味的水果。

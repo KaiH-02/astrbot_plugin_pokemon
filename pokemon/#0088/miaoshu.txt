@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">由污泥变成的宝可梦。会聚集在肮脏的地方来繁殖身体的细菌。<hr />因为会将毒素储存在体内，所以和别的地区的臭泥不同，即使接近它也不会觉得臭。<small>（阿羅拉的樣子）</small>
+紫: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">当臭泥彼此黏在一起，身体就会互相融合，从而产生新的毒素。<hr />任何垃圾都能吃得很美味，因此在处理垃圾的地方它能大显身手，十分受欢迎。<small>（阿羅拉的樣子）</small>

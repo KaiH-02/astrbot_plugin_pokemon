@@ -1,0 +1,2 @@
+晶灿钻石: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">操纵派拉斯特的是比身体还大的蘑菇。会播撒有毒的孢子。
+明亮珍珠: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">以长得比虫子身体还大的蘑菇的意志来行动。喜欢潮湿的地方。

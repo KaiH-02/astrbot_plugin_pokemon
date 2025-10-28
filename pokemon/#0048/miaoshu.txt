@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">全身上下都会渗出毒物。天黑后就会去捕捉聚在灯光处的小型虫宝可梦。
+紫: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">在黑暗中也能让眼睛发挥雷达的作用来活动。会从眼睛射出光束。

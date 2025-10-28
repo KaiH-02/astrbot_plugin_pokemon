@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">与勾帕路翁和代拉基翁并肩保护合众地区宝可梦的传说一直流传至今。
+盾: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">以敏捷的身手像旋风一般将敌人玩弄于股掌之中，会用锋利的角毫不留情地切斩对手。

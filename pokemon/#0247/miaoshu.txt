@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">这种蛹会猛烈地喷出在体内压缩好的气体，让自己飞起来搞破坏。
+紫: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">虽然全身覆盖着岩盘一样的硬壳，但它力量强大，发狂后连山都会崩塌。

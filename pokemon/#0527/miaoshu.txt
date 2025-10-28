@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">在洞窟中，如果抬头看到墙壁上留着心形的痕迹，就代表滚滚蝙蝠住在那里。
+盾: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">一边发出超音波，一边飞来飞去寻找虫宝可梦来填饱自己的肚子。

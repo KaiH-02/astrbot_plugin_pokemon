@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">见着岩石，就会用自己比钻石还硬的角将其弄碎。它这么做是为了寻找月之石。
+盾: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">神经敏感，动不动就打架。体内的肾上腺素一增加，毒素的浓度也会提高。

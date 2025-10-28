@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-一般" style="background: #FFF; border-width: 1px;">会用角来接收其他生物的正面情绪，然后将其转换为自身的能量。<small>（雄性的样子）</small><hr />厌恶斗争，只要地盘里发生争执，就会使用精神力量扔出东西来驱逐对方。<small>（雌性的样子）</small>
+紫: <td class="at-l roundy b-一般" style="background: #FFF; border-width: 1px;">时时刻刻都待在训练家身边。它会用精神力量来预知训练家的行动，并照顾其日常起居。<small>（雄性的样子）</small><hr />为了寻求喜悦和感谢等快乐的心情，会勤快地到处照顾人和宝可梦。<small>（雌性的样子）</small>

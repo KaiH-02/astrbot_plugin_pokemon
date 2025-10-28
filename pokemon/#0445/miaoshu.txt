@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">在高速穿梭时，翅膀会生成空气之刃，使周围的树木都被切断。
+紫: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">头上长着的２个突起物是起感应器作用的。前方很远处猎物的样子也能知道。

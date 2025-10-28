@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">使出行云流水般的连续攻击压倒敌人。用锋利的爪子将敌人撕裂。
+紫: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">在山中闭关，与群体的伙伴们潜心修行。根据群体的不同，踢和劈的技法也不一样。

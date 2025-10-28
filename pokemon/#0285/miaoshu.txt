@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">喜欢潮湿的地方，白天会呆在森林的树荫里一动不动。会从头上放出毒粉。
+紫: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">只要感知到了危险，就会从头顶撒出毒孢子来保护自身安全的宝可梦。

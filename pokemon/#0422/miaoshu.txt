@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">以前它的背上曾有贝壳。与大舌贝等宝可梦属于相近的物种。<small>（西海）</small><hr />最近有论文指出，这个样子的无壳海兔正在逐渐减少。<small>（东海）</small>
+紫: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">会渗透出紫色的汁液来威吓敌人。跟过去相比，这个样子的群体似乎更多了。<small>（西海）</small><hr />经常能在岩岸发现它的身影。如果只是一定程度的时间，它也能在陆地上活动。<small>（东海）</small>

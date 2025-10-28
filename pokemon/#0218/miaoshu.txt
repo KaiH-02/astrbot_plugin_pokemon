@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">由熔岩构成的身体有时会因变冷而缺损，但只要泡到熔岩中就能恢复。
+紫: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">据说在火山活动频繁的太古时代，世界上生活着比现在还多的熔岩虫。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-惡" style="background: #FFF; border-width: 1px;">性格暴躁，靠力气解决问题。为与堵拦熊一对一比拼而燃烧自己的斗志。
+盾: <td class="at-l roundy b-惡" style="background: #FFF; border-width: 1px;">通过叶子来洞悉敌人的动向。只要使出一记拳击就能让大型翻斗车变成废铁。

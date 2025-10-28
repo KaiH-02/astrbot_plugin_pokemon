@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">在发出极其强力的音波后会陷入疲劳，暂时无法飞行。
+盾: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">据说有些地区的人觉得它鼻子的形状很吉利，而把它当成幸福的象征来祭拜。

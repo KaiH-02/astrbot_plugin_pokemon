@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">因为它也能分泌出让溶解液无效的液体，所以自身不会被溶解。
+紫: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">叶子部分会变成刀刃切割对手。嘴里会吐出可溶化万物的液体。

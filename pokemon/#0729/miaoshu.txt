@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">擅长跳舞，能够边跳舞，边一个接一个地制作水做的气球扔向敌人。
+紫: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">非常关心自己的伙伴。训练家如果情绪低落，就会跳舞给予鼓励。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">会优雅地摇摆背鳍、胸鳍和尾鳍，所以被称之为水中的舞者。
+盾: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">背鳍和尾鳍像肌肉那样发达。能够以５节的速度在水中游泳。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">拥有能粉碎巨大岩石的力量。会把自己的身体埋在河底的泥土中休息。
+紫: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">如果用大大的尾鳍划水的话，速度就会快速提升。身体虽小却充满了力量。

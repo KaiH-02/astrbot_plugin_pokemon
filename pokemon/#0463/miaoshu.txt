@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">拥有不可思议的舌头，全伸出来能有身体的数倍之长。其不可思议之谜至今仍未解开。
+盾: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">舌头的灵巧程度甚至不输给人手，没有它做不到的事。相反，手指却相当笨拙。

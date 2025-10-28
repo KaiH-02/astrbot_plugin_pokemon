@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-鋼" style="background: #FFF; border-width: 1px;">会溶解金属然后吃掉。通过让液态金属在体内循环来制造能量。
+盾: <td class="at-l roundy bd-鋼" style="background: #FFF; border-width: 1px;">美录坦们虽然聚在一起生活，但当时机到来，会由最强的那１只吸收其他的伙伴来进化。

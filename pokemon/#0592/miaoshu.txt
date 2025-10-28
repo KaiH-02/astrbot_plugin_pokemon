@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-幽灵" style="background: #FFF; border-width: 1px;">会用薄纱般的手脚缠住猎物，将对手拖进８０００米深的海中。
+盾: <td class="at-l roundy b-幽灵" style="background: #FFF; border-width: 1px;">据流传至今的传说里所述，它是由沉没到海底的古代都市的居民变成的宝可梦。

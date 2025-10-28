@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-冰" style="background: #FFF; border-width: 1px;">从化石复原而来。据说当冰雪巨龙吼叫时，夜空中就会出现极光。
+盾: <td class="at-l roundy b-冰" style="background: #FFF; border-width: 1px;">当它被激怒时，就会喷出猛烈的冷气，把周围都冰封起来。

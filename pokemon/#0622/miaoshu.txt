@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-幽灵" style="background: #FFF; border-width: 1px;">被认为是由神秘的古代文明科学所创造出来的宝可梦。
+紫: <td class="at-l roundy b-幽灵" style="background: #FFF; border-width: 1px;">因谜一般的能量而活动。因为从古代开始就持续活动，说不定很快就会用尽力量。

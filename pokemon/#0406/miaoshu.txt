@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">会散布带有毒素的花粉。培育时所用的水越干净，所含有的毒性就越高。
+盾: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">对气温的变化很敏感。当它开始打开花苞，便是冬去春来之时。

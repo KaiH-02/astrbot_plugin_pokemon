@@ -1,0 +1,5 @@
+飘浮泡泡
+<th class="col-auto textblack roundy-15 bgl-一般 bw-2 _toggler_show-form1 _toggler_hide-form2 _toggler_hide-form3 _toggler_hide-form4 _toggler_hide-form5 _toggler_hide-form6">飘浮泡泡的样子
+<th class="col-auto textblack roundy-15 bgl-火 bw-2 _toggler_hide-form1 _toggler_show-form2 _toggler_hide-form3 _toggler_hide-form4 _toggler_hide-form5 _toggler_hide-form6" style="margin: 0 0 0 3px;">太阳的样子
+<th class="col-auto textblack roundy-15 bgl-水 bw-2 _toggler_hide-form1 _toggler_hide-form2 _toggler_show-form3 _toggler_hide-form4 _toggler_hide-form5 _toggler_hide-form6" style="margin: 0 0 0 3px;">雨水的样子
+<th class="col-auto textblack roundy-15 bgl-冰 bw-2 _toggler_hide-form1 _toggler_hide-form2 _toggler_hide-form3 _toggler_show-form4 _toggler_hide-form5 _toggler_hide-form6" style="margin: 0 0 0 3px;">雪云的样子

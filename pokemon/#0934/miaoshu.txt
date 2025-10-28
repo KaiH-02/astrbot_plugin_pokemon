@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-岩石" style="background: #FFF; border-width: 1px;">只要它摩擦指尖，搓出盐来撒在受伤的宝可梦身上，无论再重的伤都能瞬间愈合。
+紫: <td class="at-l roundy bd-岩石" style="background: #FFF; border-width: 1px;">盐石巨灵的周围总会有大量的宝可梦聚集而来，为了一舔它那富含矿物质的盐。

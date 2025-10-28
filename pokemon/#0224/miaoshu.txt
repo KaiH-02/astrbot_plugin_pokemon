@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">有着爱钻洞的习性。会抢夺其他宝可梦筑的巢穴，在里面睡觉。
+盾: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">有着结实的坚硬脑袋。会用带吸盘的脚缠住对手，然后再一个劲地用头猛撞。

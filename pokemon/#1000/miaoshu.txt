@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-幽灵" style="background: #FFF; border-width: 1px;">据说它的身体是由１０００枚硬币组成的。喜欢与人亲近，不管与谁都能立刻处好关系。
+紫: <td class="at-l roundy b-幽灵" style="background: #FFF; border-width: 1px;">硬币堆叠起来而形成的身体非常结实。会连续发射硬币来压制敌人。

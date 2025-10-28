@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-电" style="background: #FFF; border-width: 1px;">会以卓越的机动性来回盘旋于树木之间，并用电磁光束击落鸟宝可梦。
+紫: <td class="at-l roundy b-电" style="background: #FFF; border-width: 1px;">会抱住虫电宝吸收电能，并从巨大的颚部连续发射强力的电磁光束。

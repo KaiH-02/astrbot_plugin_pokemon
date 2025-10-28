@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-火" style="background: #FFF; border-width: 1px;">如果被它口中喷出的火焰所灼伤，那伤口无论过多久都会疼痛。
+紫: <td class="at-l roundy b-火" style="background: #FFF; border-width: 1px;">听到它恐怖的长嚎后，宝可梦会浑身发抖，一溜烟地回到自己的巢里。

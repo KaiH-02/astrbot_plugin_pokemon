@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">生活在火山口附近。由熔岩冷却凝固而成的壳里积蓄着火之能量。
+紫: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">传说野生的熔岩蜗牛数量突然增加是火山爆发的前兆。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">全身被长长的体毛覆盖着，非常耐寒。它的冰牙在下雪时会变得更粗。
+紫: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">由于被长长的体毛所覆盖，所以看不清眼前的情况，只会一个劲地猛冲。

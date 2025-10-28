@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-火" style="background: #FFF; border-width: 1px;">把辣味成分转换成火之能量，然后从红色的头朝四周发射出辣到爆炸的火焰。
+紫: <td class="at-l roundy b-火" style="background: #FFF; border-width: 1px;">绿色的头会变得凶暴，是因为脑部受到了辣味成分的刺激。一旦暴怒起来就会一发不可收拾。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-妖精" style="background: #FFF; border-width: 1px;">用体内的香囊制造香气的宝可梦。如果更换喂给它的食物，制造出的香气也会随之改变。
+盾: <td class="at-l roundy bd-妖精" style="background: #FFF; border-width: 1px;">身上飘出的香气能让人们神魂颠倒。贵妇们对它钟爱万分。

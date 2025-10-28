@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">会将静电储存在体毛中进行放电。暴风雨临近时，会从全身散发出火花。
+盾: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">会在体毛中储存静电。在空气干燥的季节会从全身散发出火花。

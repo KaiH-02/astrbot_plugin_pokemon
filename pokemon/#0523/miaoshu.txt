@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">性格暴躁充满攻击性。兴奋起来时，就会让鬃毛亮起黄色光芒并放出电击。
+紫: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">一旦听到雷鸣声，就会为了让群体中的斑斑马能通过雷电充电而成群地追赶雷雨云。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">还不擅长飞行。会看着双亲舞天鹅跳舞来学习如何拍动翅膀。
+紫: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">为了寻找水苔来吃，会在池中水深的地方游来游去，顺便锻炼身体。

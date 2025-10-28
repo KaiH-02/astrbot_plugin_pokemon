@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">曾经栖息于古代的海洋。虽然只会爬着走，但为了寻找猎物也会到陆地上来。
+盾: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">由化石复活的宝可梦。人们认为它是很多龟宝可梦的祖先。

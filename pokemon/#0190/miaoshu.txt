@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">生活在高高的树上。在树枝间跳跃移动时，会用尾巴巧妙地保持平衡。
+紫: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">会巧妙地控制比手活动得还随心所欲的尾巴，并在高高的树上生活。

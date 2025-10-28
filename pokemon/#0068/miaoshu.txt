@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">能够迅速活动４只手臂，从各个角度毫不停歇地使出拳击或手刀。<hr />手臂里充斥着超极巨化之力，因此能施展出破坏力不亚于炸弹的拳击。<small>（超极巨化）</small>
+盾: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">４只手臂在思考之前就会反射性地行动，使出多发拳击。<hr />怪力提升到了惊人境界，甚至曾经把受困的大型船只整艘扛到了港口。<small>（超极巨化）</small>

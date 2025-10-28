@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">头上的叶子拥有防污的特性。即使承载满身泥巴的宝可梦，也能保持叶子洁净。
+紫: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">在水质好的池塘会有大量莲叶童子聚集，因此有时水面会被叶子覆盖。

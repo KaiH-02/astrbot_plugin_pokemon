@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">会用坚硬的岩石来打磨刀刃般的尾巴。会躲在草丛里，趁猎物靠近时用毒牙袭击。
+紫: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">因为一直在用岩石打磨尾巴上的刀刃，所以异常锋利。和猫鼬斩是死对头。

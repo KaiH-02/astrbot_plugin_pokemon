@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">通过震动全身的瘤，引发地震般的晃动。与不良蛙是相近的物种。
+盾: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">在老年人之间广受欢迎。因为他们觉得它身上的瘤发出的震动拿来按摩刚刚好。

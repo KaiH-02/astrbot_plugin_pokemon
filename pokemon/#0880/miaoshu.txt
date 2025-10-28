@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">在远古时代曾凭借自己强大的下半身而所向无敌，但因吃光了赖以为生的植物而灭绝了。
+盾: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">会用尾部结实的肌肉发电。与下半身相比，上半身真的太小了。

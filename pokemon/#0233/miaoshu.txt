@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">利用最新科技进化而成的人工宝可梦。有时会作出不存在于程序里的反应。
+紫: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">为了能够开发行星而将多边兽升级而成，但连飞上空中都还做不到。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">任由燃烧的鬃毛随风飘扬，以每小时２４０公里的速度在大草原自由地驰骋。<hr />会从犄角发射强力的精神利刃。那超群的破坏力甚至可以在厚厚的铁板上开出洞来。<small>（伽勒尔的样子）</small>
+盾: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">奔跑速度最快的烈焰马会成为首领，决定族群前往的地点和奔跑速度。<hr />勇猛果敢，自尊心强。会在蹄子上的毛里储存精神力量，在森林中轻快地奔跑。<small>（伽勒尔的样子）</small>

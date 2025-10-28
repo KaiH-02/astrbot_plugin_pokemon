@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">由于火之能量与过剩的生命力相互结合，使它头上出现了蛋状的火球。
+紫: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">声带和火囊的阀紧邻在一起。会一边发出嘶哑的声音，一边喷洒火焰。

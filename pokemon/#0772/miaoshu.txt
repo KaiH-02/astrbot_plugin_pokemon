@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">传言说有人偷走了绝密研究资料，在伽勒尔地区创造出了新的“属性：空”。
+盾: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">以神话中的宝可梦为原型所创造出的宝可梦，被戴上了抑制力量失控的面罩。

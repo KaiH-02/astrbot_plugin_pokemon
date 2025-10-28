@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">性格冷酷，不留情面。据说绝对不会容许跟班黑暗鸦犯下失败。
+紫: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">夜行性。只要鸣叫一声，就会有超过１００只的黑暗鸦跟班聚集起来。

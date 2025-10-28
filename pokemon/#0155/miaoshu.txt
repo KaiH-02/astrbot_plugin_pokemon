@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">平时会将背部蜷起。但当它发怒或受惊时，会从背部喷出火焰。
+紫: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">背上喷出的火焰在它生气时燃烧得最为强烈，能够用来吓唬敌人。

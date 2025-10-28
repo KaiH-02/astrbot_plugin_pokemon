@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-地面" style="background: #FFF; border-width: 1px;">栖息在干燥的沙漠里。会待在捣蒜钵状的巢穴中，一动不动地持续等着猎物出现。
+紫: <td class="at-l roundy bd-地面" style="background: #FFF; border-width: 1px;">一边用大大的颚把挡道的岩石咬碎，一边挖沙子。巢穴的形状是捣蒜钵那样的。

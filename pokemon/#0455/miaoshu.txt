@@ -1,0 +1,2 @@
+晶灿钻石: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">先用甜香的唾液引诱猎物，然后用大颚大口地嚼。要花１整天吃掉猎物。
+明亮珍珠: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">将触手缠绕上树枝后一动不动的样子像极了植物。会张开大嘴等待猎物上钩。

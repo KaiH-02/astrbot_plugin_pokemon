@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-恶" style="background: #FFF; border-width: 1px;">嗅到猎物的味道后，会从臀部喷射海水，以１２０公里的时速发动袭击。
+盾: <td class="at-l roundy b-恶" style="background: #FFF; border-width: 1px;">被称为大海恶霸。进入它栖息海域的船只会无一例外地遭到袭击。

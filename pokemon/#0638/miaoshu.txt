@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">传说它曾经与代拉基翁和毕力吉翁一起，为了保护合众地区的宝可梦而与人类作战。
+盾: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">生来就具有领导风范。即使是性格狂暴的宝可梦，在勾帕路翁面前也会变得温顺。

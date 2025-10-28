@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-恶" style="background: #FFF; border-width: 1px;">如风一般在山野中奔跑。能用它像弓一样的角来感知自然灾害的预兆。
+盾: <td class="at-l roundy bd-恶" style="background: #FFF; border-width: 1px;">由于拥有感知危险的能力，因此它被人们误解为是会招来灾祸的宝可梦。

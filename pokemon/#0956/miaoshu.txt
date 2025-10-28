@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">大大的眼睛会放出精神力量使对手无法动弹。与外表不同，性格很凶暴。
+紫: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">会从彩色的褶边的缝隙间释放出精神力量，借此以时速２００公里的速度狂奔。

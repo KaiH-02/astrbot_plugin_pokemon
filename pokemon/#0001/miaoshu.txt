@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">在出生后的一段时间内，它会吸收背上种子里储存着的营养成长。
+紫: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">从出生的时候开始，背上就背着一颗种子。每当身体长大时，种子也会跟着变大。

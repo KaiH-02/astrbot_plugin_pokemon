@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-恶" style="background: #FFF; border-width: 1px;">虽然人们容易被它美丽的毛发和身姿所迷惑，但它其实是一种善变而凶暴的宝可梦。
+盾: <td class="at-l roundy bd-恶" style="background: #FFF; border-width: 1px;">和狐大盗争抢地盘。能够悄无声息地从背后偷偷靠近猎物。

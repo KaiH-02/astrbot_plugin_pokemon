@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">体毛拥有良好的韧度与质感。用它身上掉下来的毛制成的剃须刷是最上等的高级货。<hr />会用长舌头挑衅猎物。一旦猎物被自己激怒，便会猛烈地冲撞上去。<small>（伽勒尔的样子）</small>
+盾: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">用自己超群的爆发力和锐利的爪子来制服猎物。不擅长在弯曲的道路上奔跑。<hr />有着十分好战的性情。即使是比自己强的对手也会鲁莽地发起挑战。<small>（伽勒尔的样子）</small>

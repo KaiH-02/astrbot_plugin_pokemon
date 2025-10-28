@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">只要稍微弄脏了脸就会立刻去洗干净。身上脏了倒是不太在意。
+盾: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">好奇心旺盛的宝可梦。不管是什么都会试着用嘴唇去触碰，确认是否喜欢。

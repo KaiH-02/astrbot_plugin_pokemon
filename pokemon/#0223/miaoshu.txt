@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">从嘴里喷出的水连１００米外的活动猎物都能命中。
+盾: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">会用变成吸盘状的背鳍吸附在巨翅飞鱼身上，让它分一点吃剩的东西给自己吃。

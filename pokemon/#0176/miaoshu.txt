@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">据说它是为了将幸福带给性格温柔的人而现身的。
+盾: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">不待在温柔的人身边就会变得没有精神。不挥动翅膀也能浮在空中。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-幽灵" style="background: #FFF; border-width: 1px;">它是一种在土居忍士进化时，会神不知鬼不觉地出现在精灵球里的神奇宝可梦。
+盾: <td class="at-l roundy b-幽灵" style="background: #FFF; border-width: 1px;">不拍动翅膀也能四处飞行。身体里面空空的，是一种不呼吸的奇妙宝可梦。

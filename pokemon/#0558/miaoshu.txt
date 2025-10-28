@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">喜欢干燥的地方，下雨时不会从岩石里出来。有着很强的地盘意识。
+盾: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">厚实的钳子是它最大的武器。硬度高到甚至能让超甲狂犀的护具裂开。

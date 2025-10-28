@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">体内燃烧着１２００度的熔岩。一旦气温变低，熔岩就会凝固。动作也会因此变得迟缓。
+紫: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">背上的驼峰里燃烧的熔岩会转换成能量，发挥出惊人的力量。

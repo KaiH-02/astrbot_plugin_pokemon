@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-幽灵" style="background: #FFF; border-width: 1px;">据说它是由还未接触人类就去世的流浪犬宝可梦转生而来的。
+紫: <td class="at-l roundy bd-幽灵" style="background: #FFF; border-width: 1px;">爱亲近人，害怕寂寞。即使只和它玩了一小会儿，它也会一直跟在身后。

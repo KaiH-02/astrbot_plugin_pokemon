@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">勇敢而慎重。用覆盖着脸部的软毛来获取周围的信息。
+盾: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">比普通的小孩子还要聪明许多。对于得到的关爱和受到的伤害都不会忘怀。

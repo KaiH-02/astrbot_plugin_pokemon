@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">成群结队地在密林中生活。攻击性很强，森林中栖息的宝可梦都很怕它。<hr />离开族群去抚养人类的孩子。身上披着的布散发着能让孩子停止哭泣的气味。<small>（阿爸）</small>
+盾: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">长在身上的藤蔓断掉之后会变成土壤的养分，帮助森林中的植物成长。<hr />对于由自己捡来并抚养长大的人类小孩怀有深厚的感情。这份感情带给它一种特别的力量。<small>（阿爸）</small>

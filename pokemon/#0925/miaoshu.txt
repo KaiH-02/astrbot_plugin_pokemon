@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">会制造巨大的巢穴，并根据用途来分出多个房间，包含寝室、餐厅等等。<small>（三只家庭）</small><hr />不知不觉之间多了２只小孩。它们看起来像是一家子，但真相如何没人知道。<small>（四只家庭）</small>
+紫: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">不知不觉之间多了个小孩。虽然像一家子一样生活，但３只的关系仍是个迷。<small>（三只家庭）</small><hr />身型大的２只会一边保护孩子一边战斗。对抗强大的对手时会集体出阵。<small>（四只家庭）</small>

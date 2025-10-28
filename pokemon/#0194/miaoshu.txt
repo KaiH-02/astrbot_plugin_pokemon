@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">全身被透明的粘膜覆盖，如果赤手去触摸它，就会感到麻麻的。<hr />在地盘的争夺中落败而到陆地生活，渐渐地就变成用有毒的粘膜来保护身体。<small>（帕底亚的样子）</small>
+紫: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">在地面上四处走动时，会用滑溜溜的毒粘膜覆盖着身体的表面。<hr />由于单独行动很危险，因此在沼地里行走时会３、４只排成一列来彼此协助。<small>（帕底亚的样子）</small>

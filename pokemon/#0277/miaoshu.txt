@@ -1,0 +1,1 @@
+明亮珍珠: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">边在高空盘旋边搜寻猎物，发现猎物后会头朝下急速俯冲将其捕获。

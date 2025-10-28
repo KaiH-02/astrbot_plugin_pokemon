@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">２只龟脚脚会在海边找一块大小合适的岩石，附在上面一起生活。涨潮的时候会互相合作寻找食物。
+盾: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">如果２只龟脚脚配合得不好，不但无法有效地攻击和防御，甚至没办法生存下去。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-岩石" style="background: #FFF; border-width: 1px;">身上任何一个部分都由岩石构成。即使身体磨损了也会自己用岩石去修补。
+盾: <td class="at-l roundy bd-岩石" style="background: #FFF; border-width: 1px;">人们通过最新的科学技术对它的岩石身体做了调查，但是并未发现大脑和心脏。

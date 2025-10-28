@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-龍" style="background: #FFF; border-width: 1px;">大约１亿年前的宝可梦。虽然凶暴，堂堂正正的举止却略显王者之风。
+盾: <td class="at-l roundy b-龍" style="background: #FFF; border-width: 1px;">如果被它的大颚咬到，连汽车都会变得粉碎。是古代世界的王者。

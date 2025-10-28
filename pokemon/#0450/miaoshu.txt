@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-地面" style="background: #FFF; border-width: 1px;">这种宝可梦出乎意料地易怒。会通过张大嘴巴的行为来向周围展示自己的强大。
+紫: <td class="at-l roundy bd-地面" style="background: #FFF; border-width: 1px;">嘴巴张得大大的，炫耀自己的强大。向上卷起大量的沙子进行攻击。

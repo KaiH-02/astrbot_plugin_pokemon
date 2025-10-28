@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-火" style="background: #FFF; border-width: 1px;">被怪异的火焰燃烧过的灵魂无处可去，只能永远游荡在这个世界上。
+紫: <td class="at-l roundy b-火" style="background: #FFF; border-width: 1px;">会吸取并燃烧灵魂。通过摇晃手臂的火焰来让对手陷入催眠状态。

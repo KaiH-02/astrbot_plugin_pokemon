@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">虽然与烧火蚣是种类相近的伙伴，但是一见面就会大打一番。
+盾: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">牙齿上有剧毒。一旦发现看上去能吃的猎物，就会不假思索地扑上去。

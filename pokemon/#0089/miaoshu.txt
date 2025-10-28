@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">全身上下沾满污泥。光是碰到它的足迹都会遭到毒素的侵袭。<hr />体内的毒素有１００种以上。毒素和毒素之间的化学反应是其生命之源。<small>（阿羅拉的樣子）</small>
+紫: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">奇臭无比！身体带有剧毒，只要是它所经之处，任何草木都会枯萎。<hr />看上去像牙齿或爪子的东西其实是毒素的结晶。只要碰到就会中毒，所以靠近它很危险。<small>（阿羅拉的樣子）</small>

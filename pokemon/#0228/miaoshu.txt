@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-火" style="background: #FFF; border-width: 1px;">拥有十足的智慧，会在狩猎时使用多种不同的叫声来与伙伴沟通。
+紫: <td class="at-l roundy b-火" style="background: #FFF; border-width: 1px;">在联络伙伴和追赶猎物的时候，会分别发出不同种类的叫声。

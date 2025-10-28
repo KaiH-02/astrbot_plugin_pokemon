@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">沐浴在阳光下越久，身体内会涌出越多力量，背上的花苞也会渐渐成长。
+紫: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">背上的花苞会在吸收养分后鼓起。快开花时会散发出很香的味道。

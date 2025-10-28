@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-幽灵" style="background: #FFF; border-width: 1px;">每天夜里都在遗迹中徘徊。据说它拿着的面具是它还是人类时的脸。<hr />刻有诅咒的黏土板附在了哭哭面具上。据说会吸收怨念的能量。<small>（伽勒尔的样子）</small>
+盾: <td class="at-l roundy bd-幽灵" style="background: #FFF; border-width: 1px;">古代人的灵魂变成了宝可梦。为了寻找认得自己长相的人而在遗迹里徘徊。<hr />据说它是古代黏土板被带有强烈怨念的灵魂吸引后诞生的宝可梦。<small>（伽勒尔的样子）</small>

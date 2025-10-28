@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">只要拍动翅膀，羽毛就会闪现出红色的火焰，非常美丽。传说的鸟宝可梦中的１只。<hr />如果有谁接触到了它那如烈火般邪恶的气场，便会灵魂枯竭，烧得只剩白色灰烬。<small>（伽勒爾的樣子）</small>
+盾: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">相传它会用燃烧着的美丽翅膀照亮山道，救助在此遇险的人。<hr />能像燃起烈火一般燃起邪恶的气场。因为这样的外表而被命名为火焰鸟。<small>（伽勒爾的樣子）</small>

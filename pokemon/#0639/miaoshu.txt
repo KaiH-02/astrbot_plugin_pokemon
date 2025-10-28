@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">拥有异常强大的力量。会把欺负弱小宝可梦的对手打得再也站不起来。
+盾: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">代拉基翁为保护宝可梦而与人类作战的传说在合众地区广为流传。

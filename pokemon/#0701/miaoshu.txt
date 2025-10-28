@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飛行" style="background: #FFF; border-width: 1px;">利用翅膀轻盈起跳后华丽地给予对手致命一击，这种招式是在它生长的森林中磨炼出来的。
+紫: <td class="at-l roundy b-飛行" style="background: #FFF; border-width: 1px;">不集结成群，静静地生活。天敌是喜欢集体大闹的火暴猴，它们时不时就会起争执。

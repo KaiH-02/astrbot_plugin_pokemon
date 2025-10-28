@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-地面" style="background: #FFF; border-width: 1px;">在地下１米左右的地方挖洞前进，靠啃食树根之类的东西生存。偶尔会到地面上露个脸。<hr />从头上长出的金属物体是由胡子变化而来的。通过摆动跟伙伴进行交流。<small>（阿罗拉的样子）</small>
+紫: <td class="at-l roundy bd-地面" style="background: #FFF; border-width: 1px;">皮肤非常薄，所以被光照射后，就会因血液升温而变得虚弱。<hr />金色的胡子拥有感应器的功能。从洞里伸出，查探周围的状态。<small>（阿罗拉的样子）</small>

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">能够随心所欲地操纵雷电。据传说，它的巢穴处在漆黑的雷云中。<hr />羽毛相互摩擦时会发出像电一样的噼噼啪啪声，因此得到了闪电鸟这个名字。<small>（伽勒爾的樣子）</small>
+盾: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">传说的鸟宝可梦。据说只要它一摩擦翅膀，就会立刻发生落雷。<hr />脚力强劲，仅凭一脚就能把翻斗车踢得粉碎。据说能以３００公里的时速在山中奔驰。<small>（伽勒爾的樣子）</small>

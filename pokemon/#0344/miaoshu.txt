@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">似乎是由２万年前的古代人制作的泥偶蜕变而来的谜之宝可梦。
+盾: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">似乎是从古代人做的泥偶诞生而来的宝可梦。能靠念力浮在空中移动。

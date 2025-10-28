@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">吃掉的垃圾会在体内转化为毒素。毒素的成分会随着吃掉的垃圾而不同。<hr />受超极巨化之力的影响，浓度上升的毒气凝固成了被丢弃的玩具的形状。<small>（超极巨化）</small>
+盾: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">从右臂喷出的毒液十分危险，虚弱的生物只要一沾到，立刻就会丢掉性命。<hr />如果沾到它从嘴和手指喷射出来的毒气，毒素会蔓延到你的骨髓里。<small>（超极巨化）</small>

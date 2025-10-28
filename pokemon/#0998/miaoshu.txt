@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-冰" style="background: #FFF; border-width: 1px;">从嘴里喷射极低温的冷气。即使是灼热的熔岩，也能使其在一瞬间变成冰块。
+紫: <td class="at-l roundy b-冰" style="background: #FFF; border-width: 1px;">会倒转身体并从口中吐出冷气，然后靠吐气的作用力猛冲，用背鳍的剑给予敌人致命一击。

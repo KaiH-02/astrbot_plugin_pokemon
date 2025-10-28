@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">用手臂的力量从海里爬出，袭击水边的猎物。在一瞬间将对方拖入海中。
+紫: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">会用吸盘的嘴吸附在对手身上，然后用牙齿刺入并放出强大的电流。

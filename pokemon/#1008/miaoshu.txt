@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">关于它的详情尚且不明。与摩托蜥有着相似的印象，但强大与冷酷的程度远超摩托蜥。<small>（完整模式）</small><hr />古老的探险记中记载的一种叫做铁大蛇的神秘物体与它的特征一致。<small>（受限模式）</small>
+紫: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">它似乎就是古老的书籍中提及的铁大蛇。传说它曾用雷电将大地变为灰烬。<small>（完整模式）</small><hr />密勒顿这个名字是由发现它的博士命名而来。生态等详情尚且不明。<small>（受限模式）</small>

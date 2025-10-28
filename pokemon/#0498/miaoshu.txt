@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">能以有别外表的轻巧动作玩弄敌人。可从左右两个鼻孔连续发射出火球。
+紫: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">爱吃的大胃王。会把用灵敏的鼻子找出的食物烤到刚刚好再享用。

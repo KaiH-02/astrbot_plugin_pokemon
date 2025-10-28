@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-岩石" style="background: #FFF; border-width: 1px;">几乎和铁一样硬，但要是长时间浸在水里，似乎就会稍微变软一些。
+盾: <td class="at-l roundy bd-岩石" style="background: #FFF; border-width: 1px;">会对声音产生反应而动起来。在能量核心的影响下，它摸起来暖暖的。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">喜欢不卫生的地方。如果不及时清理家里的垃圾，破破袋就会过来居住。
+盾: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">诞生于塞满垃圾的垃圾袋里。它嘴里喷出的毒气是伽勒尔双弹瓦斯的最爱。

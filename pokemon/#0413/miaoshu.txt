@@ -1,0 +1,2 @@
+晶灿钻石: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">从结草儿进化过来时，蓑衣成为了身体的一部分。一辈子都不会脱下蓑衣。
+明亮珍珠: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">根据进化地点的不同，样子会发生变化。身边的材料会成为身体的一部分。

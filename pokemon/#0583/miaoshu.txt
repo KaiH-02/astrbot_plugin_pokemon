@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-冰" style="background: #FFF; border-width: 1px;">通过喝下干净的水来让自己的冰雪身躯成长。天气好的时候很少看到它。
+盾: <td class="at-l roundy bd-冰" style="background: #FFF; border-width: 1px;">性格和善，虽然会用零下１００度的冷气冻住敌人，但并不会伤及它们的性命。

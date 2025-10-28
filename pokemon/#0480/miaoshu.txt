@@ -1,0 +1,2 @@
+晶灿钻石: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">被称为知识之神。据说拥有消除与之目光交会者的记忆的力量。
+明亮珍珠: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">据说，由克希的诞生给人类带来了令生活变得丰富多彩的智慧。

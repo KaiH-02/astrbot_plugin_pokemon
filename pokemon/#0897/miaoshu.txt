@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-幽灵" style="background: #FFF; border-width: 1px;">使用视觉以外的五感探索周围的情况。据说如果被它踢到，就会灵魂出窍。
+盾: <td class="at-l roundy bd-幽灵" style="background: #FFF; border-width: 1px;">在黑暗的夜晚中奔跑，吸取正在睡觉的生物的生命能量。喜欢孤独和静寂。

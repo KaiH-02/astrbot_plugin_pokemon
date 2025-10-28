@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">率领着驹刀小兵成群结队。在地盘之争中落败的群体，会一个接一个地被吸收。
+紫: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">会用全身上下的利刃毫不留情地斩断对手。为求胜利不择手段。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">据说它是因为背上的壳又大又重，导致行动迟缓，无法捕捉到猎物，因此才会灭绝的。
+盾: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">拥有足以咬碎岩石的锋利牙齿，但是能够袭击的猎物仅限触手可以伸展的范围之内。

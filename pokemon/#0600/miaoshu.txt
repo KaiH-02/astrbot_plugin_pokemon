@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-钢" style="background: #FFF; border-width: 1px;">如果认真起来，大齿轮外圈的齿轮会和小齿轮完全接合。此时转速将会大幅提升。
+盾: <td class="at-l roundy bd-钢" style="background: #FFF; border-width: 1px;">被认为是工业技术的象征。有许多伽勒尔当地的公司选择它作为企业的标志。

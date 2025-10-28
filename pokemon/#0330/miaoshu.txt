@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">被称为沙漠精灵。隐藏在挥动翅膀掀起的沙暴中。
+紫: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">振翅声宛如歌声。若被声音夺走心神，便会被卷进沙暴，成为沙漠蜻蜓的食物。

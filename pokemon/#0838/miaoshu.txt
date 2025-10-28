@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-火" style="background: #FFF; border-width: 1px;">只要情绪激昂起来，体内的温度就会上升，会一喷出火焰一边匆忙地奔跑。
+紫: <td class="at-l roundy b-火" style="background: #FFF; border-width: 1px;">由于内部在制造煤焦油，因此就算它跑得再快，背上的煤炭山也不会崩塌。

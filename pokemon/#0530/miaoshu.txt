@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">会用变成了钢的爪和头组成钻头，无论多厚的铁板都能贯穿。
+紫: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">进化成钢的钻头拥有穿透铁板的破坏力。在隧道工程里非常活跃。

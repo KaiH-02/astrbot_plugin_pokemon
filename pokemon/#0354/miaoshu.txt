@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-幽灵" style="background: #FFF; border-width: 1px;">怨念积存在被丢弃的布偶里，从而变为了宝可梦。可以在昏暗的巷子里发现它。
+紫: <td class="at-l roundy bd-幽灵" style="background: #FFF; border-width: 1px;">强烈的怨念将玩偶变成了宝可梦。如果张开嘴，诅咒的能量就会从口中逃走。

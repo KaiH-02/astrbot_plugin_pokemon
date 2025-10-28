@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-冰" style="background: #FFF; border-width: 1px;">会出现在寒冷的季节。据说它是由在雪山死去的宝可梦或人类转生而来的。
+紫: <td class="at-l roundy bd-冰" style="background: #FFF; border-width: 1px;">会用冰制的锁链把对手勒紧之后，一口气将其冻成冰块。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-妖精" style="background: #FFF; border-width: 1px;">栖息在阳光照射不到的阴暗处。在人们面前现身时会用酷似皮卡丘的布来盖住全身。<small>（化形的樣子）</small><hr />一边假装自己是皮卡丘，一边在布里挣扎着，试图摆正折断的脖子。<small>（現形的樣子）</small>
+紫: <td class="at-l roundy b-妖精" style="background: #FFF; border-width: 1px;">最近才被认定为宝可梦。在这之前，大家一直以为它是穿着布的幽灵。<small>（化形的樣子）</small><hr />受到伤害而无法再支撑起布料的头。它一辈子都不会忘记攻击了自己的对手。<small>（現形的樣子）</small>

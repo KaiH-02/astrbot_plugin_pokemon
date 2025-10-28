@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">喜欢吸食生物的血液。据说也会把自己吸到的血分给肚子饿扁了的伙伴。
+盾: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">用小而灵活的脚走路。会悄悄接近正在睡觉的猎物，用尖牙咬住对方吸取血液。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">即使在脏水里也完全不介意的强壮的宝可梦。但破破烂烂一副寒酸的样子，所以不受欢迎。
+紫: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">最寒酸的宝可梦。会大量聚集在水草众多的河底生活。

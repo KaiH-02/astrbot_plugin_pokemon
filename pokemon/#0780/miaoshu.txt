@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">住在标高超过３０００米的山上。偶尔也会来到城镇，与住在那里的孩子们一起玩耍。
+盾: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">心地善良爱亲近人，但只要生气就会刮起强风吹倒一切。

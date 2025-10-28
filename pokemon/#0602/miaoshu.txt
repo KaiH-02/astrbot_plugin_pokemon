@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">１条的电力虽小，但是许多麻麻小鱼聚在一起，其威力可以比得上雷电。
+紫: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">会成群行动的宝可梦。拥有制造电力的器官，遇到危机时就会发电。

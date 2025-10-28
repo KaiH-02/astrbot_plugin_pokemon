@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">利用气体状的身体缠住猎物，从皮肤缓缓注入毒素，使猎物变得虚弱。
+紫: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">不管对手的体型多大，由气体构成的轻盈身体都可以将其裹住并结束它的性命。

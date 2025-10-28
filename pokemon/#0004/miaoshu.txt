@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">在尾巴上燃烧的火焰是它生命力的象征。没有活力时火焰就会变弱。
+紫: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">只要它精力充沛，尾巴尖端的火焰即使被稍微弄湿也会猛烈燃烧，而不会熄灭。

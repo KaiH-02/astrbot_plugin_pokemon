@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">从周围收集静电。以四肢着地的姿势射出的光束威力极强。
+紫: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">会在山里挖洞寻找食物。身体坚硬，即使遇到塌方也毫无问题。

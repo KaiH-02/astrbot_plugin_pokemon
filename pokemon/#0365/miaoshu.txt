@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">２、３０只一起群居。受到敌人袭击时，首领会拼命保护族群。
+盾: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">它的獠牙一生都会持续生长。即使在战斗中被折断也能逐渐恢复，只需要１年的时间便能完好如初。

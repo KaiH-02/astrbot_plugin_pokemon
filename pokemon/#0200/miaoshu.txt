@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-幽灵" style="background: #FFF; border-width: 1px;">在深夜里惊吓人类，然后把收集到的恐惧之心转化为自己的能量的宝可梦。
+紫: <td class="at-l roundy bd-幽灵" style="background: #FFF; border-width: 1px;">会突然咬住或是拉扯人的头发，然后看着对方大吃一惊的样子来取乐。

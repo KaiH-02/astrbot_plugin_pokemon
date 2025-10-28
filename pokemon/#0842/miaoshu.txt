@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">主食是甜苹果。也会食用被它甜甜的蜜汁吸引而来的小型虫宝可梦。
+紫: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">当有爱吃豚来舔食自己背上的甜甜蜜时，会吐出黏糊糊的蜜汁来将其击退。

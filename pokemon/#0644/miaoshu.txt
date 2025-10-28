@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-电" style="background: #FFF; border-width: 1px;">当尾巴的内部像马达那样旋转起来，就能制造出好几道闪电，穿透周围的一切。
+盾: <td class="at-l roundy b-电" style="background: #FFF; border-width: 1px;">在神话的描述里，如果人类失去了正义之心，它就会用狂暴的雷电毁灭他们的王国。

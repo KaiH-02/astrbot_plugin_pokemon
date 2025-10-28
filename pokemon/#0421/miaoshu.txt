@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">花苞形态时性格稳重，几乎不会动，只是静静地等待太阳光的出现。<small>（阴天形态）</small><hr />充分沐浴到阳光后活力满满的样子。会一直活泼到日落。<small>（晴天形态）</small>
+盾: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">盖起来的花瓣很硬。即使被鸟宝可梦啄到，也完全没问题。<small>（阴天形态）</small><hr />盛开的花瓣中散发出的微微的香气会吸引虫宝可梦聚集而来。<small>（晴天形态）</small>

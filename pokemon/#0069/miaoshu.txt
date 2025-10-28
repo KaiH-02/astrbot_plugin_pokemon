@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">只要周围有会动的东西，它随时都会马上作出反应，将细细的藤蔓伸过去。
+紫: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">会把脚伸到地下深处补充水分，但若在此时遭到袭击就会无法逃脱。

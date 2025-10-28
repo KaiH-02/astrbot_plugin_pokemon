@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-虫" style="background: #FFF; border-width: 1px;">会从头部的触角中释放出强烈的臭气，以此来赶走敌人保护自己。
+盾: <td class="at-l roundy bd-虫" style="background: #FFF; border-width: 1px;">别看它的脚很短，因为是吸盘，所以无论是斜坡还是墙壁都能轻松前进。

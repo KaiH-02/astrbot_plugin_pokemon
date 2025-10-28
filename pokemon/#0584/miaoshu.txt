@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-冰" style="background: #FFF; border-width: 1px;">当愤怒达到极限时，就会喷出暴风雪，把敌人和伙伴都冻成冰块。
+盾: <td class="at-l roundy bd-冰" style="background: #FFF; border-width: 1px;">体温在零下６度左右。据说是由２只多多冰贴在一起而诞生的。

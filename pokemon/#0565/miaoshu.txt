@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">连猎物的壳和骨头也都会干干净净地吃得一丝不剩，所以甲壳成长得又厚又坚硬。
+盾: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">虽然和在水中相比动作会变得迟缓，但是为了寻找猎物也会登上陆地活动。

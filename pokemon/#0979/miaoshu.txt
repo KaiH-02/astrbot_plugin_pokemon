@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-幽灵" style="background: #FFF; border-width: 1px;">当怒气突破临界点时，它获得了能够摆脱肉体束缚的力量。
+紫: <td class="at-l roundy b-幽灵" style="background: #FFF; border-width: 1px;">会将隐藏在心里的愤怒之情凝聚在拳头里，其威力能深入对手骨髓，使其粉碎。

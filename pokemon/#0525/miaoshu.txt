@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-岩石" style="background: #FFF; border-width: 1px;">橙色的结晶开始发光的时候，一定特别小心，因为它马上就会射出能量。
+盾: <td class="at-l roundy bd-岩石" style="background: #FFF; border-width: 1px;">通过声音来探测四周。要是惹它生气了，它会连身体方向也不转就朝你追来。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">用背上的长毛来接收闪电和电气宝可梦释放的电击，然后将之储存在电囊中。
+盾: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">在危急时刻会把身体卷成一团，倒竖起背上的尖刺，不分青红皂白地发出电击。

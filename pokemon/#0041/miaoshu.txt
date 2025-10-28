@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">通过嘴里发出的超音波来探查周围的情况。就算在狭窄的洞窟里也能灵活地飞行。
+盾: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">栖息在晒不到阳光的洞窟里。到了早晨便会和同伴聚集起来，一边互相取暖一边睡觉。

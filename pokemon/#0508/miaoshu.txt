@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">似乎喜欢和人类一起生活。就算是野生的长毛狗，捕捉后只要过个三天就能和人亲近。
+盾: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">以自己气派的胡须为傲。据说，每只个体在族群中的地位，就是根据胡须长度来决定的。

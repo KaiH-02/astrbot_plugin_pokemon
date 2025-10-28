@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-恶" style="background: #FFF; border-width: 1px;">认真起来时会靠折起的脚站起来进入决战模式。会在短时间内压制敌人。
+紫: <td class="at-l roundy b-恶" style="background: #FFF; border-width: 1px;">进入决战模式时会使用折叠起来的第３双脚，这会给它身体造成很大的负担，因此无法久战。

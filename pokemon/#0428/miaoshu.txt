@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">一直注意着周围的状况，遇到危险时便会施展破坏力超群的踢击。
+盾: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">当高温的季节结束后，就会换上富含空气的体毛，准备抵御寒冷。

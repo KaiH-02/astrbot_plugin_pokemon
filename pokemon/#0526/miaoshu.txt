@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-岩石" style="background: #FFF; border-width: 1px;">由于拥有健壮的身体，有时可以在工地或采石场看到它和大王铜象还有人类一起工作。
+盾: <td class="at-l roundy bd-岩石" style="background: #FFF; border-width: 1px;">它射出的能量弹具有可以击飞翻斗车的破坏力。不过只有在晴天才能射击。

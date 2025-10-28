@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-恶" style="background: #FFF; border-width: 1px;">用强力的颚咬住后，就这么拼命扭转身体，将猎物切断。
+紫: <td class="at-l roundy b-恶" style="background: #FFF; border-width: 1px;">拥有特殊的双眼，即使在沙暴中也能发现前方５０公里处的小猎物。

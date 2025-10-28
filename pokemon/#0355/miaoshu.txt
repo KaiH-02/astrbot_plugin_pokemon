@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-幽灵" style="background: #FFF; border-width: 1px;">最爱小孩的生物能量。会为了寻找孩子而在深夜的街上四处徘徊。
+紫: <td class="at-l roundy bd-幽灵" style="background: #FFF; border-width: 1px;">被它鲜红的独眼瞪着吸收生物能量时，就会受到恶寒侵袭。

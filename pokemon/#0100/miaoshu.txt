@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">靠翻滚身体来移动，如果地面凹凸不平，就会受到冲击而爆炸。
+紫: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">会出现在发电厂等地方。很多人都会把它错当成精灵球去触碰而被电麻。

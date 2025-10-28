@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-幽灵" style="background: #FFF; border-width: 1px;">潜入拳法高手的影子里复制对方的动作，最后学会了究极的奥义。
+盾: <td class="at-l roundy b-幽灵" style="background: #FFF; border-width: 1px;">拥有潜入一切影子里的能力，所以在很长一段时间里都没有任何人发现它。

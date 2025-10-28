@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">从化石被复原后有些逃了出去，有些则被人放走。这些散逸在外的菊石兽越来越成问题了。
+盾: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">已经灭绝的古代宝可梦。依靠１０只脚来划水，在水中轻盈地游曳。

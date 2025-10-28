@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">遇到强敌时会从手腕喷出火焰。有着能够跃过大楼的脚力。
+紫: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">有着能跃过３０层大楼的弹跳力。会用火焰拳将敌人烧成灰烬。

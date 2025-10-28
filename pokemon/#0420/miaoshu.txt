@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">它营养丰富的小球是鸟宝可梦的最爱。为了不被啄到而四处逃跑。
+盾: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">身体越红的樱花宝含有的营养越丰富，味道也很甜很好吃。

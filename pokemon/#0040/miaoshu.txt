@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-妖精" style="background: #FFF; border-width: 1px;">拥有细腻的毛皮。注意别惹它生气，否则它会不断膨胀并向你压过来。
+紫: <td class="at-l roundy b-妖精" style="background: #FFF; border-width: 1px;">松松软软的体毛触感绝佳，会让人一摸就舍不得离手。

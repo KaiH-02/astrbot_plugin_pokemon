@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">拥有完全相同基因的两个脑袋会通过默契的合作进行战斗。
+紫: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">２个脑袋不会同时睡着。每隔约１小时就会交替醒来，轮流负责望风。

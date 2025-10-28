@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">来自外国。生命力很强，即使是在很脏的河川里，数量也会不断增加。
+紫: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">即使水质很差也不在乎，因此没有其他水宝可梦和它争夺食物，导致其数量不断增加。

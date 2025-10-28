@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-虫" style="background: #FFF; border-width: 1px;">发热时的体温大约有８００度。会像鞭子那样弯曲身体朝着敌人弹跳过去。<hr />超极巨化之力使它的体温超过了１０００度。会用热浪烧焦对手。<small>（超极巨化）</small>
+盾: <td class="at-l roundy b-虫" style="background: #FFF; border-width: 1px;">性格极具攻击性。危险的不只是它烧烫的身体，大大的獠牙也锐利无比。<hr />超极巨化的焚焰蚣释放出的热辐射会扰乱气流，有时甚至还会引发暴风雨。<small>（超极巨化）</small>

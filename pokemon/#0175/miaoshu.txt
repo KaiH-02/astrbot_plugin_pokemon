@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-妖精" style="background: #FFF; border-width: 1px;">壳内好像塞满了很多幸福，据说如果能温柔对待它，它就会把幸运分给对方。
+盾: <td class="at-l roundy bd-妖精" style="background: #FFF; border-width: 1px;">好运的象征。据说在它的壳里装着满满的幸福。

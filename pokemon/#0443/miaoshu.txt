@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">潜伏在地洞内，如果有猎物或敌人经过，就会扑出来咬住。有时会用力过猛牙齿豁掉。
+紫: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">生活在被地热加温的横洞里。如果有敌人靠近，就会从洞里扑出来，大口咬住。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">会躺在温暖的岩石上，利用四边形的鳞片吸收的热量来制造火之能量。
+紫: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">火囊很小，因此能量会从头部的凹陷处溢出来，并摇曳晃动着。

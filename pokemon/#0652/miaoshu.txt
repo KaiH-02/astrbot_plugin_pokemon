@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-格鬥" style="background: #FFF; border-width: 1px;">当伙伴遇到危机时，就会展开手臂上的盾牌，把自身当成护盾来抵挡攻击。
+紫: <td class="at-l roundy b-格鬥" style="background: #FFF; border-width: 1px;">性格温和，不爱争斗，但只要到了紧要关头，就会用带刺的拳头击溃对手。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">全身都是稠稠的黏液。过去这个样子的它，数量可谓压倒性地多。<small>（西海）</small><hr />虽然平时都待在海岸，但如果雨下个不停，有时也会在离海很遥远的山里发现它的踪影。<small>（东海）</small>
+紫: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">能在岩岸发现它的踪影。会用黏液慢慢溶解并吸食捕捉到的猎物。<small>（西海）</small><hr />渔夫说道，虽然曾经很少遇见这个样子的海兔兽，但现在它们有增加的倾向。<small>（东海）</small>

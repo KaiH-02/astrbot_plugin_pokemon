@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">薄薄的气球状身体里贮满了剧毒的瓦斯，因此有时会发生大爆炸。
+紫: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">体内的毒瓦斯的成分比空气要轻一点，因此总是能够稍微飘在空中。

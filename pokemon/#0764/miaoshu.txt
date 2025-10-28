@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-妖精" style="background: #FFF; border-width: 1px;">会用藤蔓摘花。附在它身上的花会产生治愈的效果。
+紫: <td class="at-l roundy bd-妖精" style="background: #FFF; border-width: 1px;">身上附着花时会很开心，并发挥出治愈的效果。喜欢有很多花的地方。

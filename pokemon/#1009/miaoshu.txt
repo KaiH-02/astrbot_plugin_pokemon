@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">充满谜团的残暴生物。名字来源于古老探险记中所记载的水之怪物。
+紫: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">样子与超自然杂志所刊登的插图中的超古代水君很相似。

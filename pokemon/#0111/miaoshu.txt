@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">会把半径１０公里的范围作为自己的地盘，但当它跑着跑着，似乎就会忘记地盘的事。
+紫: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">一旦跑起来，即使撞到大石头也不会停下来。这种性情令它的栖息地变得越来越广阔。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">使用发出的精神力量，操纵特殊液体做成的手臂将岩石击碎。
+紫: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">如果人造细胞卵互相握住手，大脑就像通过网络连接一样，精神力量得以增强。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">身体侧面的线条会储存太阳光。到了夜里就会鲜亮闪烁。
+紫: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">粉红色的那部分皮肤会储存太阳光并发光。听说是用来做保护色的。

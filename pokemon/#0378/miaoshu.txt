@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-冰" style="background: #FFF; border-width: 1px;">会操控冰冷至零下２００度的冷气，将接近自己的家伙一下子冰镇起来。
+盾: <td class="at-l roundy bd-冰" style="background: #FFF; border-width: 1px;">拥有一副由冰构成的身体。据说是诞生于冰河时期冻得厚厚实实的冰块之下。

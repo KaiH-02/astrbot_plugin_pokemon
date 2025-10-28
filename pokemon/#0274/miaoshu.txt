@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-恶" style="background: #FFF; border-width: 1px;">静静地栖息于森林深处。会以草笛声来警告踏进自己地盘的对手。
+紫: <td class="at-l roundy b-恶" style="background: #FFF; border-width: 1px;">集中了知觉功能的尖鼻子能够洞察周围的状况，但同时也是它的弱点。

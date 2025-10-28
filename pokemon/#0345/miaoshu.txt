@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">从化石复原而来的宝可梦。曾经生活在大约１亿年以前温暖的大海里。
+盾: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">会吸附在海底岩石上，用花瓣一样的触手缠住接近自己的猎物。

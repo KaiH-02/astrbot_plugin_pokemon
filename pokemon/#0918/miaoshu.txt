@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-虫" style="background: #FFF; border-width: 1px;">用丝线吸附在树枝或天花板上无声无息地行动。会在自己被发现之前将猎物打倒。
+紫: <td class="at-l roundy bd-虫" style="background: #FFF; border-width: 1px;">会在自己的地盘里布下坚固又黏糊糊的丝线，来当做捕捉入侵者的陷阱。

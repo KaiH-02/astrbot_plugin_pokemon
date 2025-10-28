@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">非常喜欢沐浴阳光。会用头上的叶子来寻找温暖的地方。
+紫: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">带有香味的叶子拥有能感知周围的湿度和温度的能力。

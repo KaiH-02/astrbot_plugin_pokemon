@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">虽然坚硬的钳子有着１万马力的力量，但因为太大而行动迟缓。<hr />受到超极巨化之力影响而变得巨大的左钳可以把任何东西都夹得粉碎。<small>（超极巨化）</small>
+盾: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">巨大的钳子破坏力十足，但是因为太过沉重，不战斗的时候就很碍事。<hr />会吐出强碱性的泡沫，对手一旦被泡沫沾上，身体就会立刻溶化。<small>（超极巨化）</small>

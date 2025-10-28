@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-虫" style="background: #FFF; border-width: 1px;">正处于等待进化的状态。除了变硬之外什么都做不了，只能动也不动以免引来袭击。
+盾: <td class="at-l roundy bd-虫" style="background: #FFF; border-width: 1px;">虽然有坚硬的外壳，因为壳里的身体很软，所以无法抵抗强力的攻击。

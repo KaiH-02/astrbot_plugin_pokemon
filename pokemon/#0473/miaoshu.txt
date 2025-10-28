@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">从遥远的过去就存在的宝可梦，甚至在１万年前的冰层中也发现过它。
+紫: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">在１万年前的地层发现了被冰封的象牙猪，而且还因苏醒过来而引发了骚动。

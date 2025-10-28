@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">在甲壳内侧燃烧煤炭。遭到敌方攻击时会喷出黑烟然后逃走。
+紫: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">煤炭是其能量的来源。在煤炭龟栖息着的山里，沉睡着大量的煤炭。

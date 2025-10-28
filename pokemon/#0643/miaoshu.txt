@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-火" style="background: #FFF; border-width: 1px;">从尾部喷出火焰，像喷气式飞机那样飞翔。据说它能让世界燃烧殆尽。
+盾: <td class="at-l roundy b-火" style="background: #FFF; border-width: 1px;">在神话的叙述里，如果人类蔑视真实、放纵欲望，它就会用火焰烧尽他们的王国。

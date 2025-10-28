@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">会用坚硬的尾巴来挖穿地下深处的岩盘来筑巢。巢穴长达１０公里。<small>（二节形态）</small><hr />性情温驯，会让误闯进巢穴的宝可梦骑到自己的背上，并将其送到入口。<small>（三节形态）</small>
+紫: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">会吸进空气充满细长的肺部，然后掀起强烈的爆炸气浪，将敌人赶出自己的巢穴。<small>（二节形态）</small><hr />最近的研究发现，它的身体会有多少节是由基因决定的。<small>（三节形态）</small>

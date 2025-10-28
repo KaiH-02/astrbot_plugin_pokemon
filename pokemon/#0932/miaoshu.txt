@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-岩石" style="background: #FFF; border-width: 1px;">出生在地底的岩盐层。原意分享贵重的盐巴，因此在过去非常受到重视。
+紫: <td class="at-l roundy bd-岩石" style="background: #FFF; border-width: 1px;">身体会受到地面磨损，因此只要走过就会留下盐迹。体内会随时制造出盐来补充。

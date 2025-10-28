@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-恶" style="background: #FFF; border-width: 1px;">会忠实听从首领的命令。通过超群的团队合作，绝不会让盯上的猎物逃掉。
+紫: <td class="at-l roundy bd-恶" style="background: #FFF; border-width: 1px;">当嗅到远处有猎物的味道时，就会遵从首领的指示，成群结队地一齐出动。

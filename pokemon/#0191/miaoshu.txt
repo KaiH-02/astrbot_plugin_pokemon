@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">会在某日清晨突然掉下来。对自己的弱小心知肚明，所以直到进化为止会不断积存养分。
+紫: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">非常弱小。即使受到攻击，也只能拼命挥动着叶子来勉强赶走敌人。

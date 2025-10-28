@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">遭到比自己强大的对手袭击时，会假装受伤来迷惑对手，再趁机逃走。<hr />会成群结队地互助生活。能以零下５０度的吐息将猎物冻结实后再进食。<small>（阿罗拉的样子）</small>
+紫: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">随着身体的成长，６根温暖的尾巴的毛发也会变得更漂亮。<hr />在炎热的时候，用６根尾巴制作冰砾在周围挥洒，让身体冷却下来。<small>（阿罗拉的样子）</small>

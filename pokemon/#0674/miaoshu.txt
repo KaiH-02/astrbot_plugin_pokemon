@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-格鬥" style="background: #FFF; border-width: 1px;">会模仿自己敬为头头的流氓熊猫，向它学习战斗及捕捉猎物的方法。
+盾: <td class="at-l roundy bd-格鬥" style="background: #FFF; border-width: 1px;">为了不被小看而一直瞪着对手，然而绷紧的神经一旦稍有放松，它就会在无意中露出笑脸。

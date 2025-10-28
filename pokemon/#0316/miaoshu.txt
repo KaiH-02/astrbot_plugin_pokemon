@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">它的胃能消化任何东西。消化时产生的气体带有强烈的恶臭。
+紫: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">心脏和大脑都很小，身体的大部分是胃。会分泌出什么都能溶解的胃液。

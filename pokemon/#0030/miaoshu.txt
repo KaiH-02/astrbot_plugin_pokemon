@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">人们认为它额头上的角是为了防止给孩子喂食时刺到它们而退化的。
+盾: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">如果族群遇到了危险，会和伙伴们团结起来，施展出超音波大合唱。

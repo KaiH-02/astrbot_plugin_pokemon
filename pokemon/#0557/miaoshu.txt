@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">会在自己喜欢的石头上开洞当成住所。对石丸子还有小炭仔来说是天敌。
+盾: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">如果找不到大小合适的石头来当成自己的家，它也会住到河马兽的洞里。

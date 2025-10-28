@@ -1,0 +1,90 @@
+<th style="white-space: nowrap; min-width: 5em; padding-left:0.5em; padding-right:0.5em"><span style="float:left" class="textblack"><a href="/wiki/%EF%BC%A8%EF%BC%B0" title="ＨＰ">ＨＰ</a>：</span><span style="float:right">82</span>
+</th>
+<td style="width:180px"><div class="bd-HP bw-1 bg-HP" style="width: calc(100% * 82/255); height:20px"></div>
+</td>
+<th class="_toggle BasePoint"><small>142 - 189</small>
+</th>
+<th class="_toggle BasePoint"><small>274 - 368</small>
+</th>
+<th class="_toggle GOPower" style="display:none"><small>142 - 357</small>
+</th>
+<th class="_toggle GOPower" style="display:none"><small>274 - 505</small>
+</th>
+<th class="_toggle EffortLevel" style="display:none"><small>193 - 284</small>
+</th>
+<th class="_toggle EffortLevel" style="display:none"><small>304 - 395</small>
+<th style="white-space: nowrap; min-width: 5em; padding-left:0.5em; padding-right:0.5em"><span style="float:left" class="textblack"><a href="/wiki/%E6%94%BB%E5%87%BB" title="攻击">攻击</a>：</span><span style="float:right">121</span>
+</th>
+<td style="width:180px"><div class="bd-攻击 bw-1 bg-攻击" style="width: calc(100% * 121/255); height:20px"></div>
+</td>
+<th class="_toggle BasePoint"><small>113 - 190</small>
+</th>
+<th class="_toggle BasePoint"><small>222 - 375</small>
+</th>
+<th class="_toggle GOPower" style="display:none"><small>113 - 371</small>
+</th>
+<th class="_toggle GOPower" style="display:none"><small>222 - 536</small>
+</th>
+<th class="_toggle EffortLevel" style="display:none"><small>165 - 307</small>
+</th>
+<th class="_toggle EffortLevel" style="display:none"><small>258 - 416</small>
+<th style="white-space: nowrap; min-width: 5em; padding-left:0.5em; padding-right:0.5em"><span style="float:left" class="textblack"><a href="/wiki/%E9%98%B2%E5%BE%A1" title="防御">防御</a>：</span><span style="float:right">119</span>
+</th>
+<td style="width:180px"><div class="bd-防御 bw-1 bg-防御" style="width: calc(100% * 119/255); height:20px"></div>
+</td>
+<th class="_toggle BasePoint"><small>111 - 188</small>
+</th>
+<th class="_toggle BasePoint"><small>218 - 370</small>
+</th>
+<th class="_toggle GOPower" style="display:none"><small>111 - 368</small>
+</th>
+<th class="_toggle GOPower" style="display:none"><small>218 - 531</small>
+</th>
+<th class="_toggle EffortLevel" style="display:none"><small>163 - 304</small>
+</th>
+<th class="_toggle EffortLevel" style="display:none"><small>254 - 411</small>
+<th style="white-space: nowrap; min-width: 5em; padding-left:0.5em; padding-right:0.5em"><span style="float:left" class="textblack"><a href="/wiki/%E7%89%B9%E6%94%BB" title="特攻">特攻</a>：</span><span style="float:right">69</span>
+</th>
+<td style="width:180px"><div class="bd-特攻 bw-1 bg-特攻" style="width: calc(100% * 69/255); height:20px"></div>
+</td>
+<th class="_toggle BasePoint"><small>66 - 133</small>
+</th>
+<th class="_toggle BasePoint"><small>128 - 260</small>
+</th>
+<th class="_toggle GOPower" style="display:none"><small>66 - 308</small>
+</th>
+<th class="_toggle GOPower" style="display:none"><small>128 - 410</small>
+</th>
+<th class="_toggle EffortLevel" style="display:none"><small>103 - 204</small>
+</th>
+<th class="_toggle EffortLevel" style="display:none"><small>164 - 275</small>
+<th style="white-space: nowrap; min-width: 5em; padding-left:0.5em; padding-right:0.5em"><span style="float:left" class="textblack"><a href="/wiki/%E7%89%B9%E9%98%B2" title="特防">特防</a>：</span><span style="float:right">59</span>
+</th>
+<td style="width:180px"><div class="bd-特防 bw-1 bg-特防" style="width: calc(100% * 59/255); height:20px"></div>
+</td>
+<th class="_toggle BasePoint"><small>57 - 122</small>
+</th>
+<th class="_toggle BasePoint"><small>110 - 238</small>
+</th>
+<th class="_toggle GOPower" style="display:none"><small>57 - 296</small>
+</th>
+<th class="_toggle GOPower" style="display:none"><small>110 - 386</small>
+</th>
+<th class="_toggle EffortLevel" style="display:none"><small>91 - 183</small>
+</th>
+<th class="_toggle EffortLevel" style="display:none"><small>146 - 247</small>
+<th style="white-space: nowrap; min-width: 5em; padding-left:0.5em; padding-right:0.5em"><span style="float:left" class="textblack"><a href="/wiki/%E9%80%9F%E5%BA%A6" title="速度">速度</a>：</span><span style="float:right">71</span>
+</th>
+<td style="width:180px"><div class="bd-速度 bw-1 bg-速度" style="width: calc(100% * 71/255); height:20px"></div>
+</td>
+<th class="_toggle BasePoint"><small>68 - 135</small>
+</th>
+<th class="_toggle BasePoint"><small>132 - 265</small>
+</th>
+<th class="_toggle GOPower" style="display:none"><small>68 - 310</small>
+</th>
+<th class="_toggle GOPower" style="display:none"><small>132 - 415</small>
+</th>
+<th class="_toggle EffortLevel" style="display:none"><small>105 - 208</small>
+</th>
+<th class="_toggle EffortLevel" style="display:none"><small>168 - 280</small>

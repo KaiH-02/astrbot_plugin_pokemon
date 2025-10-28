@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">战斗时会热血沸腾。体温会急速上升，然后变成灼热的火球。
+紫: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">虽然它拥有强大的实力，为了保护伙伴能面对任何强敌，但却战胜不了饥饿。

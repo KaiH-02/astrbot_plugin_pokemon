@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">在世上流传着的传说中，它曾模仿自己的样子创造出过宝可梦。
+盾: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">据说它用各种各样的材料制作了宝可梦后，把大陆移动到了现在的位置。

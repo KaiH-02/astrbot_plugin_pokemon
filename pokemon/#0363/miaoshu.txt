@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">圆溜溜的身体被厚厚的脂肪包裹着，滚起来比走路要快。
+盾: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">会漂浮在波浪当中观察大海的状况。一旦发现猎物，就会通知群体里的帝牙海狮。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">比起进攻更擅长防守。会用铠甲般的鳞片保护孩子免受任何攻击的伤害。
+盾: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">把孩子放在背上刺与刺的空隙里来哄它们。在这时绝对不会释放毒素。

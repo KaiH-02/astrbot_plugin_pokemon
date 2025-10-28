@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">利用精神力量在空中飞翔，被称为古代都市的守护神。也有人认为它是守护神的使者。
+盾: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">人们在象征鸟飞过的沙漠的地下调查，结果在那里发现了疑似古代都市的遗迹。

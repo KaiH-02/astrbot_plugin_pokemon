@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">智力高超，性格豪迈。会用锤子打飞岩石来攻击飞在空中的钢铠鸦。
+紫: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">会轻松地挥舞超过１００公斤的锤子来夺取想要的东西，然后带回自己的住处。

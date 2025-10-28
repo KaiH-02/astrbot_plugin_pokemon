@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">用尖刺刺裂岩壁之后，它会用触手的尖端接触裂缝吸收营养。
+盾: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">拥有比钢铁还坚硬的尖刺。会利用触手上的尖刺攀附在岩壁上移动。

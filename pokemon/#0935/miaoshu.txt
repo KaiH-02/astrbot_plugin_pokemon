@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">生命寄宿在燃烧的木炭上，变成了宝可梦。即使面对强敌，也会以燃烧的斗志来迎战。
+紫: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">一旦进入战斗状态，火力就会上升至摄氏１０００度。喜欢吃油脂含量高的树果。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-虫" style="background: #FFF; border-width: 1px;">一旦被敌人袭击，便会关上壳盖保护自己。不过盖盖虫能打得开。
+盾: <td class="at-l roundy bd-虫" style="background: #FFF; border-width: 1px;">有着会对电能产生反应的奇异体质。不知为何，和盖盖虫待在一起就会进化。

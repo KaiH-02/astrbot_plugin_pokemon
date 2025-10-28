@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-幽灵" style="background: #FFF; border-width: 1px;">会在阴暗的洞窟建造住所，并用锋利的爪子挖宝石吃。
+紫: <td class="at-l roundy b-幽灵" style="background: #FFF; border-width: 1px;">身体的表面会浮现出它所吃下的宝石成分。其花纹有无数的类型。

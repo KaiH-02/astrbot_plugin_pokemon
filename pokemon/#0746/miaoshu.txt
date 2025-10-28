@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">单独１只十分弱小，所以学会了通过群体行动来对抗敌人的能力。<small>（單獨的樣子）</small><hr />虽然单独１只十分弱小，只要大家聚在一起齐心协力，就能拥有堪称海之魔物的力量。<small>（魚群的樣子）</small>
+盾: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">感觉到危险时眼睛就会变得湿润。眼泪的光亮会成为召集伙伴的信号，让许多的弱丁鱼聚在一起。<small>（單獨的樣子）</small><hr />组成阵形来对抗强大的敌人。如果在战斗中受伤，便会散开回到一只一只的样子。<small>（魚群的樣子）</small>

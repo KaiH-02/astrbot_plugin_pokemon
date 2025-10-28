@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">因为长时间生活在地下，所以眼睛几乎什么都看不到。会靠触角来探察周围的情况。
+盾: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">有时能在土里生活１０年以上。会从树木的根部那里吸取营养。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">性格悠闲自得。随心所欲游动时，头总会撞到船底。
+紫: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">性格悠闲自得。游动时头总会撞到河底的岩石或船底。

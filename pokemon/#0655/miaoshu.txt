@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">会用木杖前端的火焰在地上留下烧焦的痕迹。以前的人会通过该痕迹的形状来占卜。
+紫: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">会用念力操纵火焰。摄氏３０００度的火焰旋涡能包住对手并将其烧成灰烬。

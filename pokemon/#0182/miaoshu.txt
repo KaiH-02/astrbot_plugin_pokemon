@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">在日之石的影响下变成了昼行性宝可梦。喜欢在太阳底下跳舞。
+紫: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">会离开出生并长大的森林，组成仅有美丽花的群体。当情绪激昂起来就会开始跳舞。

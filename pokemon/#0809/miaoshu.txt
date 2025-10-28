@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-鋼" style="background: #FFF; border-width: 1px;">寿命快到尽头的时候，身体就会生锈解体。到最后细小的碎片会复活为美录坦。<hr />遥远地区的神话中所描述的独眼巨人其实就是美录梅塔超极巨化之后的样子。<small>（超极巨化）</small>
+盾: <td class="at-l roundy bd-鋼" style="background: #FFF; border-width: 1px;">美录梅塔利用离心力带动沉重的螺帽挥出的拳击被认为是宝可梦界之最。<hr />会从腹部的孔洞里发出电力强大的光束，只需一击就能让对手蒸发。<small>（超极巨化）</small>

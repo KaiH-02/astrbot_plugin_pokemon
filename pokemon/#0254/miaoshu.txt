@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">会轻快地在丛林里跑来跑去，并用手臂上长出的锋利叶子解决猎物。
+紫: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">手臂上长出的叶子锋利如刀。能轻巧地在树枝之间跳跃，向敌人发起袭击。

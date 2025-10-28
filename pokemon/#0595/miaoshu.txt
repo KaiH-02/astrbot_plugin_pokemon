@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-电" style="background: #FFF; border-width: 1px;">生活在街上的电电虫学会了从民宅的插座吸取电力的方法。
+紫: <td class="at-l roundy b-电" style="background: #FFF; border-width: 1px;">因为自己不能制造电，所以会附在其它大型宝可梦身上吸取静电。

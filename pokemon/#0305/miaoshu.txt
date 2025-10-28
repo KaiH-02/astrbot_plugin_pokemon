@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">由于可多拉所栖息的山上有着丰富的泉水和铁矿石，因此经常会与人类发生争端。
+盾: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">会用钢铁之躯互相撞击来争夺地盘。仔细看会发现钢铁盔甲上有伤痕和凹陷。

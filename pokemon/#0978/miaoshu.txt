@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">小型的龙宝可梦。会住在吃吼霸嘴里，保护自己免于外敌袭击。<small>（上弓姿势）</small><hr />身体的颜色和花纹会有差异，似乎是为了便于引诱猎物，而配合其喜好产生的变化。<small>（下垂姿势）</small><hr />鸟宝可梦是它主要的猎物。对自己的弱小心知肚明，因此会和伙伴结伴狩猎。<small>（平挺姿势）</small>
+紫: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">非常狡猾奸诈的宝可梦。会假装虚弱来吸引猎物接近，接着让自己同伙的宝可梦发动攻击。<small>（上弓姿势）</small><hr />会装死来欺骗对手。虽然体型小又没力气，却懂得运用智慧来求生。<small>（下垂姿势）</small><hr />即使在龙宝可梦当中，它的智商也是名列前茅。会膨胀喉囊来拟态。<small>（平挺姿势）</small>

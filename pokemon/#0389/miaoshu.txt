@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">在遥远的过去，人们曾假想过，在大地的下面存在着巨大土台龟。
+紫: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">有的宝可梦会在土台龟背上出生，并在此度过一生。

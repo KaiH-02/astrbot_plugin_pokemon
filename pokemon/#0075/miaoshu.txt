@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">因为走路很慢，所以靠滚来移动。途中遇到什么都不会在意。<hr />为寻找吃的石头而打架。每次隆隆石之间互相碰撞都会迸发出爆炸声和光芒。<small>（阿羅拉的樣子）</small>
+紫: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">非常喜欢吃长有苔藓的岩石。发着嘎吱嘎吱的声音，１天吃１吨以上。<hr />受到喜欢吃的石头影响，它全身都带着电。性格非常好斗。<small>（阿羅拉的樣子）</small>

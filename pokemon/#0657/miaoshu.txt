@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">擅长活用地形的战术。投掷被泡泡包着的小石头时百发百中。
+紫: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">指尖能紧贴垂直的墙壁，即使是高楼大厦，它也能轻松登顶。

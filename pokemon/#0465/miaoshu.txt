@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">最近的研究表明，它那能够自由伸长的２个手臂其实是由藤蔓聚集而成的。
+盾: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">栖息的地域越是温暖，藤蔓生长得就越快。藤蔓变长后，它会亲手将其扯断使其变短。

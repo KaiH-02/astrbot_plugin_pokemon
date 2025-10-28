@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">一旦被像蜜一样的香味吸引到它的口中就会无法得救。只会被它的溶解液溶化掉。
+紫: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">溶掉了大量食物的溶解液会更加甜美，从而变得更容易吸引猎物上门。

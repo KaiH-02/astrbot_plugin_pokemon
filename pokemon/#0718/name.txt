@@ -1,0 +1,6 @@
+基格尔德
+<th class="col-auto textblack roundy-15 bgl-龍 bd-地面 bw-2 _toggler_hide-form1 _toggler_hide-form2 _toggler_hide-form3 _toggler_show-form4 _toggler_hide-form5 _toggler_hide-form6" style="margin: 0 0 0 3px;">５０％形態
+<th class="col-auto textblack roundy-15 bgl-龍 bd-地面 bw-2 _toggler_hide-form1 _toggler_hide-form2 _toggler_show-form3 _toggler_hide-form4 _toggler_hide-form5 _toggler_hide-form6" style="margin: 0 0 0 3px;">１０％形態
+<th class="col-auto textblack roundy-15 bgl-龍 bd-地面 bw-2 _toggler_show-form1 _toggler_hide-form2 _toggler_hide-form3 _toggler_hide-form4 _toggler_hide-form5 _toggler_hide-form6">细胞
+<th class="col-auto textblack roundy-15 bgl-龍 bd-地面 bw-2 _toggler_hide-form1 _toggler_hide-form2 _toggler_hide-form3 _toggler_hide-form4 _toggler_show-form5 _toggler_hide-form6" style="margin: 0 0 0 3px;">完全體形態
+<th class="col-auto textblack roundy-15 bgl-龍 bd-地面 bw-2 _toggler_hide-form1 _toggler_show-form2 _toggler_hide-form3 _toggler_hide-form4 _toggler_hide-form5 _toggler_hide-form6" style="margin: 0 0 0 3px;">核心

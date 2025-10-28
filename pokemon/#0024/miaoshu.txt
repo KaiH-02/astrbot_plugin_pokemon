@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">腹部的花纹看起来像一张可怕的脸。弱小的敌人只要看到这个花纹就会被吓跑。
+紫: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">个性非常执着，一旦锁定了猎物，就会穷追不舍。

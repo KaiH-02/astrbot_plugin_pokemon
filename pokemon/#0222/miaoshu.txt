@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">头顶上的珊瑚枝即使折断了也会再长出来。人们会把漂亮的珊瑚枝当成保佑孕妇的护身符。<hr />常出现在从前曾是大海的地方。如果不小心错把它当成石头踢，就会遭到它的诅咒。<small>（伽勒尔的樣子）</small>
+盾: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">在温暖的大海里生活。也曾经大量栖息于上古时期的伽勒尔近海。<hr />它是因急遽环境变化而死去的远古太阳珊瑚。会用珊瑚枝吸取人的精气。<small>（伽勒尔的樣子）</small>

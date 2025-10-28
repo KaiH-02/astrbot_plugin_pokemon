@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">擅长如舞蹈般的踢技。头上的角拥有与体毛和指甲相同的成分。
+紫: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">会以角为轴旋转并施展华丽的踢击。角会在一生中不停生长。

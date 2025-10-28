@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-地面" style="background: #FFF; border-width: 1px;">全身包覆着坚硬的皮肤，就算被车撞到也安然无恙。但是对雨却毫无招架之力。
+紫: <td class="at-l roundy bd-地面" style="background: #FFF; border-width: 1px;">虽然平时性情稳重，但一旦被激怒，就会把身体蜷成一团，滚动着猛冲过来。

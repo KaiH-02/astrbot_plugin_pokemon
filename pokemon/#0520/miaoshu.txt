@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">飞行速度不可小觑。无论飞到多远的地方，都会记得自己的主人和巢。
+盾: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">头脑聪明而且记性很好。似乎有许多快递员将它选为自己的搭档。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">身体被特殊的液体包裹着，因此在任何环境下都能生存下去。
+紫: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">放出精神力量击退来袭的敌人。用心灵感应和伙伴对话。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">会制造电能，并传送到脚上作为奔跑时的辅助动力。可以不眠不休地奔跑三天三夜。
+盾: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">电力增强了它的脚力。当以最高速度奔跑时，时速可以轻易超过９０公里。

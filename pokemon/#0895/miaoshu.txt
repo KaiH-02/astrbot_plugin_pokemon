@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-龙" style="background: #FFF; border-width: 1px;">有一种未经证实的学术说法认为它手臂的形状是古代龙宝可梦的头。
+盾: <td class="at-l roundy bd-龙" style="background: #FFF; border-width: 1px;">整个身体是龙之能量的结晶。据说它拥有所有龙宝可梦的能力。

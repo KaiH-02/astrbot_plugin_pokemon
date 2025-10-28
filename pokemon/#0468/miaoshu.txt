@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">不会出现在发生争端和纷乱的地方。近来几乎见不到它的身影。
+盾: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">被称为会带来恩惠的宝可梦，从很久很久以前开始，人们就视它为吉祥之物。

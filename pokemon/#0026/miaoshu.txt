@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">尾巴会发挥接地线的作用把电导入地面，因此自己不会被电到。
+紫: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">如果脸颊上的电囊储存的电力达到最大时，两支耳朵就会直直地竖起。

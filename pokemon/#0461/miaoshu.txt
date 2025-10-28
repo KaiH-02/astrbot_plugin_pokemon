@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-冰" style="background: #FFF; border-width: 1px;">进化后变得更加狡猾，会通过用爪子在石头上留下记号来与伙伴交流。
+紫: <td class="at-l roundy b-冰" style="background: #FFF; border-width: 1px;">４～５只一组进行行动。在岩石和树木上留下记号，以团队合作捕杀猎物。

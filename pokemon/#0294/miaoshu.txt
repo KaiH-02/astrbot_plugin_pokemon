@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">它的耳朵有着扬声器的功能。会从耳朵中发射出威力足以掀翻一整座房子的音波。
+盾: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">它发出的大叫声不仅会刺激听觉，还会压缩空气造成冲击波将敌人吹飞给予伤害。

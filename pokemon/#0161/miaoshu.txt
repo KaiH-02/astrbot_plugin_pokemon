@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">警戒心很强的宝可梦。柔韧摆动的尾巴肌肉发达，摸上去很硬。
+紫: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">遭遇敌人时，会用尾巴站立，让身体显得比平时更大，并以此来威吓对手。

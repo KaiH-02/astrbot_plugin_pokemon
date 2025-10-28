@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-龙" style="background: #FFF; border-width: 1px;">在飞流直下的瀑布的保护下反复蜕皮，逐渐变得越来越大。
+紫: <td class="at-l roundy bd-龙" style="background: #FFF; border-width: 1px;">出生的时候就已经很大了。在反复蜕皮的成长过程中，身体会变得越来越长。

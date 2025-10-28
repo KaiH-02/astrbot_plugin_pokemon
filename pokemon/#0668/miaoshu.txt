@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-一般" style="background: #FFF; border-width: 1px;">雌性的火炎狮会合力捕杀猎物，因此群体中不会有谁挨饿。
+紫: <td class="at-l roundy b-一般" style="background: #FFF; border-width: 1px;">在战斗时，雄性的鬃毛会提升到摄氏２０００度。光是靠近都会造成重度灼伤。

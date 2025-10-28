@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-龙" style="background: #FFF; border-width: 1px;">据说它全身散发出气场时，周围的天气会在转眼间发生突变。
+紫: <td class="at-l roundy bd-龙" style="background: #FFF; border-width: 1px;">被称为是神圣的宝可梦。当它全身开始微微发光时，周围的天气也会随之改变。

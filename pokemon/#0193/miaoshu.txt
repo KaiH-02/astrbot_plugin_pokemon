@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">会高速扇动翅膀让自身停留在空中以监视自己的地盘。
+紫: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">因为它无需转动大大的眼珠就能环视各个方向，所以连敌人和食物也能马上发现。

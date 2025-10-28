@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">用它那弹力十足的毛织成的地毯就像是弹簧垫，可以站上去蹦蹦跳。
+盾: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">长得长长的角是为了向异性求爱而存在的。它从不会把角当做武器。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-妖精" style="background: #FFF; border-width: 1px;">能从人们身上的气味里嗅出他们的身心状态。在医疗领域的实际应用备受瞩目。
+盾: <td class="at-l roundy bd-妖精" style="background: #FFF; border-width: 1px;">因为体毛里富含空气，所以摸起来十分柔软，重量也比看起来要轻。

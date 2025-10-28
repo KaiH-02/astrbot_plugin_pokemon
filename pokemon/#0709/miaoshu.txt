@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">通过根茎连接树木监视森林的每个角落。会用诅咒击退可疑分子。
+紫: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">对住在森林里的宝可梦很亲切，即使头上繁茂的叶子被当成住所也不会在意。

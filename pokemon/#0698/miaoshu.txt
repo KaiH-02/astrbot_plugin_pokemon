@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-冰" style="background: #FFF; border-width: 1px;">从化石中成功复原。曾经在没什么天敌的寒冷地区群居。
+盾: <td class="at-l roundy b-冰" style="background: #FFF; border-width: 1px;">已经灭绝的古代宝可梦。有时候它还会以冰封的状态被发现喔。

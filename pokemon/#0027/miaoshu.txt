@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-地面" style="background: #FFF; border-width: 1px;">会挖出深深的洞穴用来生活。当危险逼近时，会蜷起身体一动不动地忍受敌人的攻击。<hr />栖息在雪山。钢的甲壳非常坚固，但因为过于坚硬，身体没法蜷缩起来。<small>（阿罗拉的样子）</small>
+紫: <td class="at-l roundy bd-地面" style="background: #FFF; border-width: 1px;">无论从多高的地方掉下来，只要将身体蜷成一团便能反弹起来得救。<hr />让穿山鼠在冰上滑行，比赛滑行的距离。这是自古就有的阿罗拉的庆典之一。<small>（阿罗拉的样子）</small>

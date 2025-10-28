@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">藤蔓即使断了也能无限生长，里面的真面目是什么样子，直到今天也未被查明。
+盾: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">藤蔓有着独特的香气。在伽勒尔的部分地区被当做香草使用。

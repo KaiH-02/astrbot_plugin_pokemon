@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">没力量的可怜宝可梦。即使偶尔跳得比较高，也只能勉强超过2米。
+紫: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">很久以前的鲤鱼王好像要比现在强上一些。但是现在却弱得可怜。

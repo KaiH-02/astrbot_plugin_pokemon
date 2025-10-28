@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">在伽勒尔的某些地方，迷唇姐被称作冰之女王，受到人们的畏惧与崇拜。
+盾: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">伽勒尔的迷唇姐外表靓丽，拥有纤细叫声的也不在少数，甚至有为其着迷的粉丝。

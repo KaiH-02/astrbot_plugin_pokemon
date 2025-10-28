@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">从尾部的孔洞吸入空气，燃起火焰。如果孔洞被堵住了，身体就会不舒服。
+盾: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">将火焰当成舌头来使用。会一点一点地熔化铁蚁坚硬的外骨骼，然后把它吃掉。

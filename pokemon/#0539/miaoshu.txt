@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">不断地寻求强大的实力。要是看到了在山上修行的打击鬼，就静静地离开吧。
+盾: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">不断重复练习的打击鬼所使出的空手劈拥有足以劈开大海的破坏力。

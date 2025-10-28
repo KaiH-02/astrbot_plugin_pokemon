@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">从右侧的钳子里让气体爆炸来发射水。会狙击飞在空中的宝可梦。
+紫: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">钳子即使脱落也会再长出来，里面的肉虽然可以食用，但由于味道太独特因此很挑喜好。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">角的威力足以粉碎钻石原石。会和伙伴碰撞彼此的角，来对角进行打磨。
+紫: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">因为进化成仅靠后腿便能走路了，所以即使在险要的山上，也能扩展栖息地了。

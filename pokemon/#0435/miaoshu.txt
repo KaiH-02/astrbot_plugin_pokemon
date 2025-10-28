@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-恶" style="background: #FFF; border-width: 1px;">会从尾巴尖端喷出奇臭无比的液体进行攻击，然而面对来自上方的攻击时会不知所措。
+紫: <td class="at-l roundy b-恶" style="background: #FFF; border-width: 1px;">从尾巴尖端喷出散发臭味的液体进行攻击。连发时臭味会减轻。

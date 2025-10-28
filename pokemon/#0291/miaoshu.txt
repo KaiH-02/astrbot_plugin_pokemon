@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">如果一直听它的叫声，就会让人头痛不止。会以眼睛无法看清的速度移动。
+盾: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">行动十分迅速的宝可梦。说它无论什么攻击都能避开也不夸张。非常喜欢甘甜的树液。

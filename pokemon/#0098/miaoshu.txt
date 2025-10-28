@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">能在海边上找到它。巨大的钳子即使断掉，今后也会再长出来。
+盾: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">如果危险逼近，就会从嘴里吐出泡沫包裹全身，让身体看起来更大。

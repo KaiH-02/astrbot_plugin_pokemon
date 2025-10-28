@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-火" style="background: #FFF; border-width: 1px;">在炎热之地因其燃烧的身体而备受嫌弃，但在寒冷之地却被信奉为太阳的化身。
+紫: <td class="at-l roundy b-火" style="background: #FFF; border-width: 1px;">会撒出火焰鳞粉。最危险的不是高温，而是会耗尽周围的氧气。

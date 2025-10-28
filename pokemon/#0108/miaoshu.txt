@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">据说如果碰到了它黏糊糊的唾液却放任不管的话，就会变得奇痒无比，停不下来。
+盾: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">主要以虫宝可梦为食。会用长长的舌头舔对手，等对手麻痹后将其整个吞下。

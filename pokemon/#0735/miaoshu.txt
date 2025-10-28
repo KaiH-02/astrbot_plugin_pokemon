@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">只要发现猎物的踪迹，就会充满耐心地蹲守在该地点直到日落。
+紫: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">擅长专心致志地追寻猎物的足迹。然而它似乎觉得个性单纯的贪心栗鼠追起来不够过瘾。

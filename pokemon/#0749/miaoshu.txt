@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-地面" style="background: #FFF; border-width: 1px;">裹在身上的泥巴是它吃下的土反刍而成的。就算长时间晒在阳光下也不会干掉。
+紫: <td class="at-l roundy bd-地面" style="background: #FFF; border-width: 1px;">走路虽慢，力气却很大。即使背着比自己重５０倍的行李，走路速度也不会有变化。

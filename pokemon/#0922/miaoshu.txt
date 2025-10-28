@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">当群体受到袭击的时候，会率先挑起战斗，并活用电击的格斗招式打倒敌人。
+紫: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">使用的格斗技非常独特。会一边用手掌给予打击，一边用肉球释放电击。

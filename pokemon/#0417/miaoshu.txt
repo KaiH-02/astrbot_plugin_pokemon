@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">脸颊上拥有电囊的宝可梦的一员。储存的电力会从尾巴释放出去。
+紫: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">有时候也会发现为了将储存的电分给同伴而互相摩擦颊囊的帕奇利兹。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-地面" style="background: #FFF; border-width: 1px;">摆脱悲伤后，进化得更加强壮。以骨头为武器，勇敢地与敌人进行交锋。<hr />点燃手中的骨头，为吊慰伙伴而通宵舞蹈。<small>（阿罗拉的样子）</small>
+盾: <td class="at-l roundy bd-地面" style="background: #FFF; border-width: 1px;">进化后，与原本戴在头上的母亲头骨完全融为一体，而且性格也变得十分凶暴。<hr />据说，它手中的骨头上燃烧的诅咒之火，会给它的身心留下永远无法治愈的痛楚。<small>（阿罗拉的样子）</small>

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">翅膀上附着着鳞粉，每次翩翩扇动翅膀，就会播撒剧毒的粉末。
+紫: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">会激烈地拍动大大的翅膀，并且撒下毒粉来发动攻击。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">拔刀术的高手。会用收在前腿铠甲里的大刀一剑定胜负。
+紫: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">统率着群体，对不守规矩的家伙，会毫不手软地予以痛击，性情严格。

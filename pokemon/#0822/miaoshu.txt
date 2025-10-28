@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-飞行" style="background: #FFF; border-width: 1px;">据说它拥有高级的智慧，是因为相较于其他鸟宝可梦，它的大脑体积更大。
+紫: <td class="at-l roundy bd-飞行" style="background: #FFF; border-width: 1px;">头脑聪明，凡是靠鸟嘴和爪子能够操控的工具，它都可以轻易地学会用法。

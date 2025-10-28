@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-冰" style="background: #FFF; border-width: 1px;">会冻结周围的空气，以冰之面罩来保护脸部，并将背鳍变为冰剑。
+紫: <td class="at-l roundy b-冰" style="background: #FFF; border-width: 1px;">冻住背鳍，并使其形成剑，再使出前空翻来攻击对手。完成此举需要强健的腰腿。

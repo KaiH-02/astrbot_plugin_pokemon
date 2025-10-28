@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">战斗前会背过身去向对手展示自己的火焰有多么厉害。
+紫: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">覆盖身体的皮毛绝不会被点燃。受到任何火焰攻击它都能安然无恙。

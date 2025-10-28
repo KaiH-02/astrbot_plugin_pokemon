@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">拥有非常高的智力。据说它记得从生到死发生过的所有事情。
+盾: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">会操纵强大的超能力。据说它双手握着的汤勺就是用那力量制造出来的。

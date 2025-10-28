@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">在阴暗的地方制造迷宫。一旦被发现，就用尾巴挖掘地面逃之夭夭。
+紫: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">一旦被谁看见了它的身影，就会用尾巴挖洞逃走。能用翅膀稍微浮在空中。

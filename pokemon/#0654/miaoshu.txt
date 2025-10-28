@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">会点燃尾巴上的树枝并挥动它向伙伴传递信号。遇到危险时会转动树枝画圈。
+紫: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">从尾巴拔出树枝时会起火。能将这道火焰作为火种使出强而有力的招式。

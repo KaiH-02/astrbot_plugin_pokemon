@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">日积月累地进行艰苦锻炼，认真钻研招式。进化后的样子会根据所习得的招式不同而改变。
+盾: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">拉紧头上又白又长的体毛，就会变得斗气势高昂，并从丹田涌出力量。

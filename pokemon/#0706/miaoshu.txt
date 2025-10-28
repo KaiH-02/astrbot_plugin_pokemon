@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-龍" style="background: #FFF; border-width: 1px;">热爱雨水。下雨时能看见它漫步在山野间的身姿，是性格温和的宝可梦。
+紫: <td class="at-l roundy bd-龍" style="background: #FFF; border-width: 1px;">一旦生气便会令人束手无措。它会用强到可以撞飞翻斗车的尾巴攻击来大闹特闹。

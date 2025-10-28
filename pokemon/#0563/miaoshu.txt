@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-幽灵" style="background: #FFF; border-width: 1px;">拥有闪亮亮的黄金之躯。据说它已再也无法记起自己曾是人类。
+盾: <td class="at-l roundy bd-幽灵" style="background: #FFF; border-width: 1px;">死神棺象征着国王的财富，因此许多古墓里都有它的壁画。

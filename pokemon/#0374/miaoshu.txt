@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">让身上放出的磁力和地上的磁力相互排斥，从而飘浮在空中。
+紫: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">所有的细胞都由磁铁构成。会从身体发出磁力与伙伴交流。

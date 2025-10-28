@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">即使面对强敌也不惧挑战。在紧要关头会紧紧抓住对手，然后用身上的刀刃将其刺穿。
+紫: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">刀刃的损伤可以致命。每当战斗结束后，就会用心爱的磨刀石来精心保养。

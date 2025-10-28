@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">一整天都在搬运食物。据说曾有遇险的人因为信使鸟的食物而得救。
+紫: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">总是在搬运食物，遇到袭击时，会丢出身上带着的食物来保护自己。

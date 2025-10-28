@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">在气势磅礴的军团中，只有站上顶点的那只劈斩司令才能进化成仆刀将军。
+紫: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">会引领大军来战斗，却不擅长困难的战术，只会用蛮力来压制对手。

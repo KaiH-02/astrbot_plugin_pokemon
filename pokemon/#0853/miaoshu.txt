@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">全身都是肌肉。会用触手施展绞技，威力无与伦比。
+盾: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">会为了试自己的身手而登上陆地寻找对手。战斗结束后就会回到海里。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-恶" style="background: #FFF; border-width: 1px;">潜藏在沙中像游泳一样移动。是为了不被敌人发现和不让体温下降而采取的机智行为。
+紫: <td class="at-l roundy b-恶" style="background: #FFF; border-width: 1px;">为了避免体温下降，会进入沙漠的热沙中，让自己隐藏起来生活。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">在锐利的爪子尖端有强烈的电流流过，只要稍稍碰擦到，就能让敌人晕厥。
+紫: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">当把尾巴和伙伴连接在一起时，就能从爪子释放出更为强大的电击。

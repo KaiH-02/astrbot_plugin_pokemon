@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">全身都是肌肉，虽然只有小孩那么大，却可以扔飞１００个成年人。
+盾: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">时时刻刻都充满力量。由于体力过剩而去举起岩石消磨时间，也因此变得更强。

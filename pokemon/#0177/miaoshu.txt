@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">能够灵巧地跳上树干。喜欢在枝头上啄食新长出来的嫩芽。
+盾: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">由于羽翼未丰，所以会跳着移动。一直在注视着什么。

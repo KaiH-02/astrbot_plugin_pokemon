@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">诞生于臭氧层的宝可梦。当包裹核心的外壳变重了，就会掉落到地面上。<small>（流星的样子）</small><hr />掉落到地上的小陨星虽然会试图回到宇宙，但却无法如愿，只能逐渐消逝。<small>（核心）</small>
+紫: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">摸它叫它，它都会作出些什么反应，但并不清楚这些反应是否出自它自身的意志。<small>（流星的样子）</small><hr />以大气中的尘埃为食物。据说核心的颜色是根据尘埃含有的成分而定。<small>（核心）</small>

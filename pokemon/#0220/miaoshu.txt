@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">会用鼻子的前端挖掘地面寻找食物，即使是结冰的地面也毫无问题。
+紫: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">会通过摩擦鼻尖来挖掘地面并觅食。偶尔会挖到温泉。

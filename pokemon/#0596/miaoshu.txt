@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-电" style="background: #FFF; border-width: 1px;">会用带电的丝设下陷阱。会慢慢地享用触电后无法动弹的猎物。
+紫: <td class="at-l roundy b-电" style="background: #FFF; border-width: 1px;">被敌人袭击的话，会吐出大量带电的丝，制作成电的屏障。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">如果是从正面的话，可以防住所有的攻击，但从后方被袭的话就束手无策了。
+紫: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">群居的护城龙们在遭到敌人袭击时，会排成横排，用坚硬的脸来抵挡攻击。

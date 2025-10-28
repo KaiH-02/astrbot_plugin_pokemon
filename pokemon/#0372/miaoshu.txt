@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-龙" style="background: #FFF; border-width: 1px;">细胞在壳中以爆发般的速度变化，为进化做准备。
+紫: <td class="at-l roundy bd-龙" style="background: #FFF; border-width: 1px;">能反弹任何攻击。因为太结实，身体很重，所以动作有点迟缓。

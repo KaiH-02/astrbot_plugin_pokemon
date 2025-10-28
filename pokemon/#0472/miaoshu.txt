@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">只要顺利乘上微风，哪怕一次翅膀都不拍，也能环绕这个星球一周。
+紫: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">可以不发出振翅声而在空中飞行。用长长的尾巴捕捉猎物，再用牙齿一击刺中要害。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">从勾帕路翁、代拉基翁和毕力吉翁那里学会了战斗。驰骋全世界，不断修行。<small>（平常的样子）</small><hr />通过下定战斗的决心，让自己全身充满力量，并改变了自己的样子。<small>（觉悟的样子）</small>
+盾: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">据说当它挺过了艰难的战斗，额头上的角就能得到锻炼，从而激发出自己真正的力量。<small>（平常的样子）</small><hr />沉睡在身体深处的力量包裹住了它额头上的角，形成了能撕裂一切的剑。<small>（觉悟的样子）</small>

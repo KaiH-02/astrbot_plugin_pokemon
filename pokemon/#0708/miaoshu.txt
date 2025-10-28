@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">传说它绿色的树叶能治百病。可一旦摘下来便会马上枯萎。
+紫: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">死去的孩子的魂魄附在树桩上，变成了宝可梦。会徘徊在森林中寻找伙伴。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">会用单脚旋转着移动。也能看到颠倒过来旋转的天秤偶。
+盾: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">在古代遗迹被发现。会一边旋转一边移动。晚上睡觉的时候也是单脚站着。

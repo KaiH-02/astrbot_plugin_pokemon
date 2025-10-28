@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">在广阔大海的某处，似乎存在着只有快龙群居的岛。
+紫: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">体型很大，能在空中飞行。大约只需１６小时就能绕地球１周。

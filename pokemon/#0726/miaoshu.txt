@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">脖子上挂有火焰铃铛。喷出火焰的时候，会叮铃铃地发出很响的声音。
+紫: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">如果亲近了，也会对训练家撒娇，但是力量很强，爪子也很锋利，所以会被弄得全身是伤。

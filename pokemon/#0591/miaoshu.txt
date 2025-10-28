@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">小心它喷出的带毒的孢子。被喷到的地方会长出蘑菇，就像是败露球菇的菌伞。
+紫: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">会拟态成精灵球，但对宝可梦是否有效，目前尚不明确。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">当它旋转自己的身体时，会发出太阳般的光芒，让敌人的眼睛暂时失明。
+盾: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">太阳能量是其力量之源，所以白天会很强。旋转时身体会发光。

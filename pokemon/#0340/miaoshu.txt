@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">领地意识非常强烈。如果有外敌接近，就会剧烈摇晃地面并发动袭击。
+紫: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">成群的鲶鱼王在水面上跳跃的景象被认为是地震的前兆。

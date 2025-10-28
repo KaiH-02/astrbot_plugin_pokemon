@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">据说它那蓝色的美丽羽毛是由冰构成的。会飘曳着长尾巴飞过茫茫雪山。<hr />用精神力量制作出的羽毛形刀刃能像裁纸般轻松地劈开厚厚的铁板。<small>（伽勒爾的樣子）</small>
+盾: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">拥有能够自由操纵冰的能力。据说它栖息在永久冻土的雪山。<hr />拥有急冻鸟之名的宝可梦。发射出的光束能让对方的身体像结冰一样失去自由。<small>（伽勒爾的樣子）</small>

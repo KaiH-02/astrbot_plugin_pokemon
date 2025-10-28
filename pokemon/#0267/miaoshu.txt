@@ -1,0 +1,2 @@
+晶灿钻石: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">会用细长的嘴巴刺向对手，并吸取对手的体液。生性好斗。
+明亮珍珠: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">当花圃中满开鲜花时就会飞来飞去收集花粉。有着与外表不符的凶暴性格。

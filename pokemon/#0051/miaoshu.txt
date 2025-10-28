@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-地面" style="background: #FFF; border-width: 1px;">３个脑袋会轮流行动，是为了让周围的土地变得松软而容易挖掘。<hr />闪着金光的胡须是高灵敏的感应器。连数公里外的声音也能通过振动感知到。<small>（阿罗拉的样子）</small>
+紫: <td class="at-l roundy bd-地面" style="background: #FFF; border-width: 1px;">在地下挖洞前进，会趁对手不注意的时候，从其他地方发动攻击。<hr />金属材质的胡须很重，所以速度不怎么快，但有着能挖穿坚硬岩盘的力量。<small>（阿罗拉的样子）</small>

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">游动时速度上来后，甚至会从波浪上起飞，然后就这样滑翔１００米。
+盾: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">悠然地畅游在大海中。就算有觊觎食物残渣的铁炮鱼吸附在自己身上也毫不在意。

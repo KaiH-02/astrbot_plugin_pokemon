@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">虽然是个大胃王，却不怎么擅长捕食。会和米立龙联手捕捉猎物。
+紫: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">把米立龙当作头领般敬重。虽然是个大力士，但头脑似乎不是很聪明。

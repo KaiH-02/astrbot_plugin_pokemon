@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">为了制造又大又坚固的锤子，会去袭击劈斩司令的群体然后收集金属。
+紫: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">栖息在堆满破铜烂铁的地方。为了测试锤子的强度，会和伙伴们激烈地敲打彼此。

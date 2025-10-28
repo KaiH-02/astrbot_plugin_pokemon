@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">人们相信晚上看到它就会发生不吉利的事。因此，它是受人忌讳的宝可梦。
+紫: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">遇见黑暗鸦时，若是毫无提防地跟随其后就会受到迷惑，并被丢在山路上。

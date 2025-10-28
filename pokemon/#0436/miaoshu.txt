@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">过去的人们相信，铜镜怪背上的花纹里蕴藏着神秘的力量。
+紫: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">能在古墓找到它。据说它背上的花纹蕴藏着神秘的力量。

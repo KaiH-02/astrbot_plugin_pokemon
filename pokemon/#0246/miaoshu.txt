@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">诞生于地下深处。它吃完整座山的土壤后，就会为了成长而变成蛹。
+紫: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">出生在地下深处。不把周围的泥土吃光，就无法到地面上来。

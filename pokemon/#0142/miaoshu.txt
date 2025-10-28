@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">它是一种古代的凶猛宝可梦。据说，就算运用当今最先进的科技，也无法将其完美复原。
+盾: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">长着锯子般的牙齿。甚至连钢属性宝可梦的皮肤都会被它的牙齿撕成碎片。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">能挤出营养十足的鲜奶，因此从很久以前开始就一直支持着人类和宝可梦的生活。
+盾: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">如果不每天帮它挤鲜奶，它的身体就会不舒服。鲜奶的味道会随季节改变。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">挥动手工制造的锤子来保护自己，但却经常被会吃金属的宝可梦抢走锤子。
+紫: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">敲打铁屑来制作锤子。直到做出满意的作品前，会一遍又一遍地重做。

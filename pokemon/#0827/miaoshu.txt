@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-恶" style="background: #FFF; border-width: 1px;">靠抢夺其他宝可梦找到的食物为生。脚上长着软乎乎的肉球，走路时不会发出丝毫声响。
+盾: <td class="at-l roundy bd-恶" style="background: #FFF; border-width: 1px;">性格谨慎且狡猾。在偷盗食物逃走的时候会用尾巴擦掉自己的足迹。

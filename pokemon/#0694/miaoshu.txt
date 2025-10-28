@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-一般" style="background: #FFF; border-width: 1px;">当它张开头部的褶边用太阳光发电，就能使出威力强大的电属性招式。
+盾: <td class="at-l roundy b-一般" style="background: #FFF; border-width: 1px;">拥有太阳能发电的结构。如果有人打扰它发电，它就会因心理压力而衰弱。

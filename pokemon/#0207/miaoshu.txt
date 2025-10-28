@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">在陡峭的岩壁上筑巢。每次滑翔之后，就要跳着回到巢里。
+紫: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">像在空中滑行一样飞向对手，贴到对手脸上让其大吃一惊后再用毒针进行攻击。

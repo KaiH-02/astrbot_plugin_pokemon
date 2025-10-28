@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">对于气味比雄性更敏感。会一边用胡须确认风向，一边在下风处寻找食物。
+盾: <td class="at-l roundy bd-毒" style="background: #FFF; border-width: 1px;">用坚硬的门牙咬碎树果吃。和雄性相比，角的尖端稍圆一些。

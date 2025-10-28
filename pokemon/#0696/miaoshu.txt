@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-龍" style="background: #FFF; border-width: 1px;">复活而来的古代宝可梦。性格既粗野又任性，能用大颚咬碎任何东西。
+盾: <td class="at-l roundy b-龍" style="background: #FFF; border-width: 1px;">又任性又爱撒娇。即使它只是闹着玩，也会让训练家受重伤。

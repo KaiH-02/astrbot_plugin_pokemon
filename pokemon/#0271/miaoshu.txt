@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">根据北上的古老传说记载，这是喜爱恶作剧的小孩转生而来的宝可梦。
+紫: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">喜欢待在食物丰富的水边。为了不和鸟宝可梦争夺食物而变成了夜行性的宝可梦。

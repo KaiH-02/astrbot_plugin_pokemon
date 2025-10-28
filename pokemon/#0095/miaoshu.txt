@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">会一边在地里挖掘前进，一边吸收各种坚硬的物体，以此让身体变得更加结实。
+盾: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">弯曲扭动巨大结实的身体，以时速８０公里的猛烈劲头向前挖进。

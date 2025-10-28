@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">会用锋利的镰刀割开草丛前进。因为动作实在太快，眼睛来不及看清。
+紫: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">双手的镰刀锋利无比，砍断越多坚硬的东西，锋利的程度就越能得到提升。

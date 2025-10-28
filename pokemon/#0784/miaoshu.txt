@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">会瞬间挥起垂下的手臂，用擅长的拳击将对手击飞至高空。
+紫: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">会敲响鳞片来测试对手胆量。弱小的家伙会被那声音吓跑。

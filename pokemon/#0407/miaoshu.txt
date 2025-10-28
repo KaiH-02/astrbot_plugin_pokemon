@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">会用馥郁芬芳的花香迷惑敌人，并用荆棘上的鞭子猛力抽打对方。
+盾: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">右手的毒是速效的，左手的毒则是慢性的。无论哪边的毒性都能致命。

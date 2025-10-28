@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">有着漂亮的毛色，很多人想把它当宠物养，但它很爱乱抓，所以很难养熟。
+紫: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">性情凶暴，当它竖起尾巴时要多加小心。那是它要飞扑过来咬你的前兆。

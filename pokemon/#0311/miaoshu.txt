@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">从身体撒出火花来为伙伴加油。会爬上电线杆吸取电力。
+紫: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">能从电线杆上吸取电力。会通过让体内储存的电流短路来发出声音。

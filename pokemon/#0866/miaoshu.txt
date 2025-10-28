@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">踢踏舞的达人。会挥动手中的冰杖，向观众表演轻快的舞步。
+盾: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">幽默的动作使它获得了众人的喜爱。能从腹部的图案释放出精神力量。

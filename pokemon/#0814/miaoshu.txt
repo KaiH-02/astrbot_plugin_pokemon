@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">蓬松的体毛让它更容易提升火之能量的温度，放出更强的火焰。
+紫: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">擅长丰富多彩的踢技，但利用因火焰而变热的额头使出的头锤也十分强劲。

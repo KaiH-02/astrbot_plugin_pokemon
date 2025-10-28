@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">当它释放强烈的精神力量时，被称为核心的器官就会发出七彩的光芒，
+盾: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">会高速旋转着身体一边游泳一边吸收微小的浮游生物。

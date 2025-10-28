@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">擅长运用全身肌肉来强而有力地游泳，但不知为何生活在陆地上。
+紫: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">如果只是一瞬间的话，它能够利用发达的四肢在水上奔跑。

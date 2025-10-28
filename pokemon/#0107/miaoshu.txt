@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">会用左右组合拳把敌人逼入绝境，再使出时速５００公里的直拳一口气打败对手。
+紫: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">整个拳头都是肌肉。每隔３分钟就要休息一下来调整呼吸和情绪。

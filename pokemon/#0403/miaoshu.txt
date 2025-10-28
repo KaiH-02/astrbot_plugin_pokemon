@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">每当活动身体时，肌肉就会伸缩产生电。危机时刻，身体会发光。
+紫: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">通过伸缩肌肉来产生电流。当它陷入危机时，体毛会发出刺眼的亮光。

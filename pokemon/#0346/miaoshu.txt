@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">虽然脚很短走得慢，但脖子和触手能伸长３倍，因此能捉到远处的猎物。
+盾: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">用触手将猎物缠住后，会用消化液将其溶化，然后吸收其中的养分。

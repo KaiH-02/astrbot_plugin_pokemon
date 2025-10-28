@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">能用４根翅膀浮在空中，并前后左右自由地飞来飞去。
+紫: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">如果淋到雨，独特的眼珠花纹触角就会变重，使它连飞都飞不起来。

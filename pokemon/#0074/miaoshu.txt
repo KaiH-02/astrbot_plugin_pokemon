@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">不动的时候怎么看都是颗小石头。要是因此不小心踩到它，它就会挥舞拳头大发雷霆。<hr />带有磁力的石头身体。在磁力特别强的部分，铁矿砂密密麻麻地附着哦。<small>（阿羅拉的樣子）</small>
+紫: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">很多人只是没注意到，其实只要细心观察周围，就能发现有很多小拳石。<hr />如果踩到在地面睡觉的小拳石，就会发出叮——的响声，一下子全身都麻痹了。<small>（阿羅拉的樣子）</small>

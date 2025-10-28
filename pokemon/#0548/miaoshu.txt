@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">头上的叶子就算落了也会立马长回来。叶子的味道很苦，但用来一咬就能瞬间恢复精神。
+紫: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">如果时不时修剪叶子，就会长成圆鼓鼓很华丽的样子。

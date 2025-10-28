@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">光芒是它维持生命的能量。由于一直沉睡于地下，身体因积存在体内的杂质而发黑。<hr />支配着索尔迦雷欧的样子。性格残暴，会用背部与四肢的爪子将猎物大卸八块。<small>（黃昏之鬃）</small><hr />将露奈雅拉完全支配，强行让它释放出光能，并把光能吸收。<small>（拂曉之翼）</small>
+盾: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">为生存而发狂般地寻找着光。会发射出激光，将所有东西切成碎片。<hr />附在索尔迦雷欧身上，强行吸取它无限涌出的能量，四处造成破坏。<small>（黃昏之鬃）</small><hr />附在露奈雅拉身上的样子。变得更加凶暴，将万物视为敌人，会用激光烧尽一切。<small>（拂曉之翼）</small>

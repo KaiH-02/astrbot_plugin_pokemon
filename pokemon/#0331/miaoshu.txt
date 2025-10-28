@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">喜欢沙漠之类的严酷环境。靠体内储存的水分可以生存３０天。
+紫: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">栖息在少雨的干燥地方。黄色的花朵１年绽放１次。

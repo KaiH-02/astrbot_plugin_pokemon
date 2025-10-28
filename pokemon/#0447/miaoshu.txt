@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">伙伴之间会通过发出波导来进行与彼此的沟通。可以持续奔跑一整晚。
+紫: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">它所拥有的神奇力量可以通过波形来分辨喜悦和愤怒这样的情感。

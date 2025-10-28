@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">和大群伙伴一起行动，通过和伙伴彼此推挤来锻炼自己的忍耐力。
+盾: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">具有集体行动的习性。睡觉的时候会聚集在洞窟中，和伙伴们把身体挨在一起。

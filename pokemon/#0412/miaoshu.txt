@@ -1,0 +1,2 @@
+晶灿钻石: <td class="at-l roundy bd-虫" style="background: #FFF; border-width: 1px;">为了抵御寒冷的秋风，会用小树枝和落叶当材料，做成蓑衣裹在身上。
+明亮珍珠: <td class="at-l roundy bd-虫" style="background: #FFF; border-width: 1px;">如果蓑衣在战斗中坏掉了，就会用附近的材料立刻重新做一件蓑衣。

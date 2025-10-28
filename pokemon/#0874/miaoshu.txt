@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-岩石" style="background: #FFF; border-width: 1px;">在距离它生息地很远的地方，有岩盘和它身体的岩石成分是一致的。
+紫: <td class="at-l roundy bd-岩石" style="background: #FFF; border-width: 1px;">每天眺望着日升日落。会用超过２００公斤的双脚悠然自得地在草原上阔步。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">用电刺激肌肉，所以能迅速行动。用电也能缓解肌肉疼痛，因此很快会治愈。
+盾: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">极少出现在人前。据说它的住所就在雷电落下的地方。

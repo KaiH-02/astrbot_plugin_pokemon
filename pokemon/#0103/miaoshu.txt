@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">被称为会走路的热带雨林。每个果实都有自己的脸，而且拥有各自的想法。<hr />能让长脖子像鞭子一样弯曲，并用头重重地敲打对手。自己也会有些头晕眼花。<small>（阿罗拉的样子）</small>
+紫: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">据说在极少数的情况下，当有其中一个头掉落到地面，就会变成蛋蛋动起来。<hr />悠然惬意地长大之后，它便不再需要原来的精神力量，沉睡于体内的龙之力量已经觉醒。<small>（阿罗拉的样子）</small>

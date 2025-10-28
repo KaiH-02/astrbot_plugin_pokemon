@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-恶" style="background: #FFF; border-width: 1px;">虽然总是在靠吃种子来抑制饥饿感，但若是饿过头，就会心烦意乱变得粗暴。<small>（满腹花纹）</small><hr />性情凶恶又粗暴的家伙。即使用光了恶能量，也会大闹到填饱肚子为止。<small>（空腹花纹）</small>
+紫: <td class="at-l roundy b-恶" style="background: #FFF; border-width: 1px;">胃很小，所以不常吃袋子里的种子的话，肚子马上就会饿。<small>（满腹花纹）</small><hr />因饥饿导致荷尔蒙失衡，使颊囊中的电能转化成了恶属性的能量。<small>（空腹花纹）</small>

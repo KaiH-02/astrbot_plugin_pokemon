@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-妖精" style="background: #FFF; border-width: 1px;">有很多学者认为，它大大的手掌是因为要表演默剧而发达起来的。<hr />擅长踢踏舞。会用冷气制造出冰之地板并将其踢起，以此作为保护自己的障壁。<small>（伽勒尔的樣子）</small>
+盾: <td class="at-l roundy b-妖精" style="background: #FFF; border-width: 1px;">擅长表演默剧。用手指放出的波动制造墙壁，保护自己免于大多数攻击。<hr />会从脚底释放出冷气。一整天都会在自己冻住的地板上努力练习踢踏舞。<small>（伽勒尔的樣子）</small>

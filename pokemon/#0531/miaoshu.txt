@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">拥有敏锐的听觉。连２公里以外小石头滚动的声音都能听到。
+盾: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">心地善良的宝可梦。通过触角接触，就能了解对方的心情和身体状况。

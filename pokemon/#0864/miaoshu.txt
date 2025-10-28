@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-幽灵" style="background: #FFF; border-width: 1px;">灵力增强之后从壳里被解放出来。用灵体保护着内核中的灵魂。
+盾: <td class="at-l roundy bd-幽灵" style="background: #FFF; border-width: 1px;">一定要小心它那包覆着灵魂的灵体。如果触摸到，就会像石头一样动弹不得。

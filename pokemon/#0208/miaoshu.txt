@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">据说当大岩蛇活到了１００年以上，身体的成分就会变得如同钻石一般。
+盾: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">人们认为它的身体是因为堆积了很多和泥土一起吞下的铁元素，才会发生变化的。

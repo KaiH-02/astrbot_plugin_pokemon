@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">在火山地带能以极低概率发现的矿石让它实现了部分身体变为岩石的进化。
+紫: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">野蛮、粗鲁又狂暴的家伙。通过挥舞巨大沉重的岩石斧头来干掉猎物。

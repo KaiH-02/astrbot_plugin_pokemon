@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-恶" style="background: #FFF; border-width: 1px;">即使发现猎物也不会单独发起攻击。会等待伙伴的到来，发动集体攻击。
+盾: <td class="at-l roundy b-恶" style="background: #FFF; border-width: 1px;">拥有锋利的牙齿和结实的下颚。水手们绝不会主动靠近利牙鱼的栖息地。

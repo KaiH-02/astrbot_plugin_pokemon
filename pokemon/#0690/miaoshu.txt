@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">混进漂于海上的碎藻里，以此来避开敌方的耳目。吃下腐坏的海藻后就能制造出毒素。
+紫: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">不擅长游泳。一旦被卷进狂风暴雨里，就有可能被冲到远处而无法回家。

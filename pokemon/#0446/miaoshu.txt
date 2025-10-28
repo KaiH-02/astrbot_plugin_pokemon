@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">每天必须要吃和自重同等分量的食物。味道的好坏并不在意。
+紫: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">会在拼命进食的途中忘记藏到体毛下的食物。

@@ -1,0 +1,2 @@
+晶灿钻石: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">夜行性宝可梦。被灯光引诱的毒粉蛾会把行道树上的叶子吃得一塌糊涂。
+明亮珍珠: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">受到袭击时会猛烈地扇动翅膀撒出剧毒的粉末。太阳下山后就会开始活动。

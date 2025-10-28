@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-恶" style="background: #FFF; border-width: 1px;">为了要看见人们困扰的样子而去偷盗他们的物品。和偷儿狐是竞争对手。
+盾: <td class="at-l roundy bd-恶" style="background: #FFF; border-width: 1px;">会用可爱的动作让对手放下戒心，趁对方靠过来时冷不防地用爪子猛抓，然后得意地大笑。

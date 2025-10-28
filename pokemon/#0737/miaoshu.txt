@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-电" style="background: #FFF; border-width: 1px;">用结实的外壳保护自己。会为了进化而大量进食落叶和腐叶土。
+紫: <td class="at-l roundy b-电" style="background: #FFF; border-width: 1px;">虫电宝消化吃掉的落叶时能产生电能并将其储蓄。会从颚部的尖端放出电流。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">性情狂暴，充满攻击性。并且拥有顽强的生命力，会在不知不觉间数量增多。<small>（红条纹的样子）</small><hr />颜色相同的会集结成群。最大的敌人是红色的野蛮鲈鱼的群体。<small>（蓝条纹的样子）</small><hr />群居在极其寒冷的海里，通过互相分享食物生活。时机一到，就会返回出生的河川。<small>（白条纹的样子）</small>
+紫: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">性情凶恶，甚至被称为河里的小混混，其实它是吃吼霸和下石鸟等的袭击目标。<small>（红条纹的样子）</small><hr />颚部的力道强大无比，连铁板都能留下齿痕。性格也是非常地凶猛。<small>（蓝条纹的样子）</small><hr />与野蛮鲈鱼的生态相差甚远，因此它们是不同种类的说法在近年以来备受支持。<small>（白条纹的样子）</small>

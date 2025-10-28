@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-幽灵" style="background: #FFF; border-width: 1px;">被称为邀引月亮之兽。通过将一切的光转化为能量来维持生命。
+盾: <td class="at-l roundy b-幽灵" style="background: #FFF; border-width: 1px;">夺走四周所有的光，自己则变身为满月的模样，在黑夜中散发出光芒。

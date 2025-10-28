@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-地面" style="background: #FFF; border-width: 1px;">会敏捷地跑来跑去，擅长用背上的针和尖锐的爪进行攻击。<hr />钢针是用冰覆盖住的。被它刺中会造成很深的伤口，还会被冻伤。<small>（阿罗拉的样子）</small>
+紫: <td class="at-l roundy bd-地面" style="background: #FFF; border-width: 1px;">身上的刺是皮肤硬化后变成的。会将身体蜷成一团，用刺刺向对手进行攻击。<hr />很久以前曾栖息在沙漠里。会用利爪牢牢地插入山体，即便是攀爬冰山也不会滑落。<small>（阿罗拉的样子）</small>

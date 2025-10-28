@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-幽靈" style="background: #FFF; border-width: 1px;">很久以前因这把剑而丧命之人的灵魂成为了独剑鞘的灵魂。
+盾: <td class="at-l roundy b-幽靈" style="background: #FFF; border-width: 1px;">独剑鞘剑格上的蓝色眼珠是它的本体。会用陈旧的布吸取人类的精气。

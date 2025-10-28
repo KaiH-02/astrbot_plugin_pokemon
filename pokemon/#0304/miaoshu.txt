@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">食用铁矿石，偶尔也会吃铁路的轨道，从而打造出保护身体的钢铁盔甲。
+盾: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">进化的时候，钢铁盔甲会全部脱落。人们曾经将其捡来活用于生活。

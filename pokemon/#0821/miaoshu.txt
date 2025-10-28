@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-飞行" style="background: #FFF; border-width: 1px;">性格勇敢，冒失莽撞。眼睛周围的白色花纹会让懦弱的宝可梦感到畏惧。
+紫: <td class="at-l roundy bd-飞行" style="background: #FFF; border-width: 1px;">雌性比雄性更加神经质。一旦羽毛被弄脏了，就会怒火中烧地用鸟嘴猛啄。

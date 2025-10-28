@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">通过发出足以造成头痛的音波来充分削弱猎物之后，用黏糊糊的舌头将其捉住。
+盾: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">有时也会发出悦耳的叫声。身上突起物越大的蓝蟾蜍越能在更广的音域来鸣叫。

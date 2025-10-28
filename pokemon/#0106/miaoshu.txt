@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">在踢技命中对手的瞬间，会让脚底的肌肉变硬，将威力提升到最高。
+紫: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">能自由地伸缩腿的韧带，让踢技的攻击范围扩大至２倍。

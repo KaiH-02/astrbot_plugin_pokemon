@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">几乎已灭绝的宝可梦。每３天会脱一次皮，使自己的壳变得越来越坚硬。
+盾: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">虽然存在已经灭绝的说法，但据说在一部分地区还是经常能见到它的身影。

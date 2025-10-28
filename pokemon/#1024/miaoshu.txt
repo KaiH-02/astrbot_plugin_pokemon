@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">通过将能量变为坚硬的结晶来保护自身。堪称太晶之源的宝可梦。<small>（普通形态）</small><hr />一旦察觉到危险，它就会用太晶的结晶制作出坚固的甲壳以备战。<small>（太晶形态）</small><hr />太晶能量异常增强后的样子。与古代人所认为的世界很像。<small>（星晶形态）</small>
+紫: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">人们以前一直认为它们曾生活在古代帕底亚，但因地壳变动影响而灭绝。<small>（普通形态）</small><hr />若太晶的甲壳受到对手招式的攻击，就会将其能量吸收，供自己使用。<small>（太晶形态）</small><hr />跟据古老的探险记记载，它被掩埋在地底的样子就像浮在宇宙的星星一样。<small>（星晶形态）</small>

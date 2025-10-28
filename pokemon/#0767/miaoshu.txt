@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">无论是腐烂的东西还是垃圾都能吃光光，是大自然的清道夫。巢穴附近总是保持干净。
+盾: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">成群聚集，随时提高警惕。只要察觉到有敌人，就会分散开来四处逃窜。

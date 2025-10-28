@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">由于储存了过多电力，造成它身体表面有些部分连绒毛都长不出来了。
+紫: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">如同橡胶般光滑的肌肤虽不导电，但体毛却很容易蓄电。

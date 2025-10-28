@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-虫" style="background: #FFF; border-width: 1px;">同类之间以角的成色划分等级。一只凯罗斯的角越粗越结实，它就越受异性欢迎。
+盾: <td class="at-l roundy bd-虫" style="background: #FFF; border-width: 1px;">用角夹住猎物后，不是直接把对方切成两半，就是强行把对方扔飞。

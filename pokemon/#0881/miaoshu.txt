@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-冰" style="background: #FFF; border-width: 1px;">它冻成冰的上半身在颤抖后可以产生电能。非常不擅长走路。
+盾: <td class="at-l roundy b-冰" style="background: #FFF; border-width: 1px;">曾经生活在古代的海边，能用身体的冰来保存食物，但由于动作太迟缓而灭绝了。

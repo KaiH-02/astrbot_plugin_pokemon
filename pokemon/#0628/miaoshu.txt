@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">勇猛果敢的天空战士。身上受的伤越多，就越会受到伙伴的尊敬。
+紫: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">为了伙伴的话，无论受多重的伤都不会放弃战斗，是勇敢的天空战士。

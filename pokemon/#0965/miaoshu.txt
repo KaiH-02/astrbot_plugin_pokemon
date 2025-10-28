@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">据说是神秘的毒宝可梦钻进了放置于废弃工厂的引擎里，从而诞生了它。
+紫: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">钢铁的身躯才是本体。会贴在岩石上将其成分转换为活动所需的能量。

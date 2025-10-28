@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">能熟练控制尾部火焰的大小，以自己擅长的距离进行战斗。
+紫: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">尾巴上的火焰越大，蓝色脸谱的色泽越鲜艳，在群体中的地位就越高。

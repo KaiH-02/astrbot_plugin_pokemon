@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">若看到它卷起左右两只耳朵，就说明它此时身体和心理状态不佳，需要呵护。
+盾: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">会利用把卷卷的耳朵伸直时产生的威力进行攻击。越训练，这一招式的威力就越强。

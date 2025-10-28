@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">每１０００年让它听一次清澈的歌声，就能让它维持７天的清醒。
+盾: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">传说当它从１０００年的沉睡中醒来时，会实现写在它头部许愿笺上的愿望。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">吃苹果的果肉长大。会用体液提高苹果外皮的强度，同时避免苹果腐烂。
+紫: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">平时生活在苹果中。如果失去了苹果，身体的水分就会流失，从而逐渐虚弱。

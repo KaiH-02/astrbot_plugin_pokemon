@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">会一边睡觉一边操纵超能力。梦的内容会影响它使用的能力。
+盾: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">能够在睡梦中使出瞬间移动。据说它睡得越熟，就能移动到越遥远的地方。

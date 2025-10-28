@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">不发出一丝声响地滑翔，急速接近敌人。在对方还未发觉时，就使出猛烈的脚踢。
+紫: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">在狭窄黑暗的地方会很平静。有时候也会用训练家的怀抱或包包代替巢穴。

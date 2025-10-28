@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-电" style="background: #FFF; border-width: 1px;">潮间带便是它的巢穴。制造电的器官由于泥里的细菌而发达起来。<hr />栖息于富含铁质的泥巴里，因此获得了结实坚固的钢铁身躯。<small>（伽勒尔的样子）</small>
+盾: <td class="at-l roundy b-电" style="background: #FFF; border-width: 1px;">当从身上的黄色斑纹里释放出强大电流时，它会莫名地露出微笑。<hr />会藏在泥巴里，用显眼的嘴唇吸引猎物接近自己，接着用锯齿般的钢鳍紧紧将对手夹住。<small>（伽勒尔的样子）</small>

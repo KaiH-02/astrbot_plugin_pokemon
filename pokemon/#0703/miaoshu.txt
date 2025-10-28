@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-妖精" style="background: #FFF; border-width: 1px;">从出生开始，数亿年间一直都沉睡在地底。挖掘洞窟的话，偶尔会挖出它。
+紫: <td class="at-l roundy b-妖精" style="background: #FFF; border-width: 1px;">诞生于高温高压的地下深处。会从宝石的部分发射光线保护自身。

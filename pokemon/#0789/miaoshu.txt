@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">来自其他的宇宙。气体构成的身体十分轻盈，连微风都能把它吹走。
+盾: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">没有警戒心且好奇心强，所以经常会遇到麻烦。危急时会用瞬间移动来逃跑。

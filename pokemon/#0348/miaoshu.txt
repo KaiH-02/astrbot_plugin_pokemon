@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-虫" style="background: #FFF; border-width: 1px;">进化之后登上了陆地。下半身得到了强化，尾巴的攻击破坏力极强。
+盾: <td class="at-l roundy b-虫" style="background: #FFF; border-width: 1px;">栖息在陆地，但也擅长游泳。会潜入大海寻找猎物，用锋利的爪子给予致命一击。

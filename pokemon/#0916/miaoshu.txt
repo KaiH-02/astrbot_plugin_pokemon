@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">以自己细致透亮的肌肤为傲。会从尾巴的前端释放出凝缩的香气。<small>（雄性的样子）</small><hr />会释放出如花般的香气。肌肉发达的腿可以轻而易举地跳过５米高。<small>（雌性的样子）</small>
+紫: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">会从全身散发出香甜妖艳的气味，令雌性的宝可梦为它神魂颠倒。<small>（雄性的样子）</small><hr />喜欢干净，个性一丝不苟。会让花香包裹全身来治愈周围的宝可梦们。<small>（雌性的样子）</small>

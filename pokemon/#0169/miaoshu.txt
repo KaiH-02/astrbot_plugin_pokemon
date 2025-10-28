@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">双脚变成了翅膀。可以悄无声息地高速飞行，亮出牙齿咬向猎物的后颈。
+盾: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">可以自由地控制４根翅膀振翅而飞。即使在狭窄的洞窟内也能保持速度飞来飞去。

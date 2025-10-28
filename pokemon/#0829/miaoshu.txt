@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">当它把单脚扎进地面里，并且沐浴充分的阳光，花瓣就会染上鲜艳的颜色。
+盾: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">会随着微风一边转圈圈一边愉快地唱歌。许多人因为喜欢这可爱的模样而培育它。

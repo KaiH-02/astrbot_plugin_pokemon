@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">拥有高度的飞行能力。雌性擅于持久，雄性擅长速度。<small>（雄性的样子）</small><hr />拥有很高的飞行能力，耐力更是出类拔萃。比雄性更不亲近人。<small>（雌性的样子）</small>
+盾: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">头脑聪明，所以自尊心也强。如果能成为高傲雉鸡的训练家，所有人都会对你刮目相看。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">会闪烁发光体来让对手丧失斗志，从而保护自己不受强敌袭击。
+紫: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">倒立会让它血流通畅，头脑清晰，因此超能力招式的威力也会大大提高。

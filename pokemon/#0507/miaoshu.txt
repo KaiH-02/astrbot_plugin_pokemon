@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">十分聪明，容易亲近。也有人认为它是第一种成为人类同伴的宝可梦。
+盾: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">覆盖在身上的黑色体毛既厚又有弹性，甚至能把尖锐的牙齿也反弹回去。

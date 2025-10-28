@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-妖精" style="background: #FFF; border-width: 1px;">长长的耳朵是灵敏的感应器。通过聆听水中的声音，能分辨出是什么在动。
+紫: <td class="at-l roundy b-妖精" style="background: #FFF; border-width: 1px;">只要静静地聆听，就能分辨出湍急的河流中有些什么。

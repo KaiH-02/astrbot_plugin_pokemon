@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">力量不亚于挖掘机，连坚硬的岩盘也能挖掘。在隧道建设工程中十分活跃。
+盾: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">肚子上的体毛保温性能优秀。在过去，人们会用它的落毛来制作保暖服装。

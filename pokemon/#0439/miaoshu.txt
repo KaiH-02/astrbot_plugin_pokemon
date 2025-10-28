@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-妖精" style="background: #FFF; border-width: 1px;">会模仿一切进入眼帘的事物。一心一意模仿踏冰人偶华丽的舞步，不停地练习。
+盾: <td class="at-l roundy b-妖精" style="background: #FFF; border-width: 1px;">像徒弟一样跟随着擅长跳舞的踏冰人偶，拼命模仿它的舞步。

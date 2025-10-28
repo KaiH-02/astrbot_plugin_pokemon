@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">２根胡子是灵敏的雷达。即使在泥泞浑浊的水中，也能侦查到猎物的位置。
+紫: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">会用２根长长的胡须探索浑浊的河底。用湿滑的粘膜保护着身体。

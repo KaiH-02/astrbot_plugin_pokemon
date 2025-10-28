@@ -1,0 +1,2 @@
+晶灿钻石: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">非常喜欢吃花蜜。会抢夺三蜜蜂采集到的蜜，然后自己吃掉。
+明亮珍珠: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">没有固定的住处。为了寻找爱吃的花蜜，它会不停地飞过山野。

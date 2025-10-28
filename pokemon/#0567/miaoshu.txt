@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">会为了飞翔而助跑。助跑的距离大约为４公里，跑步的速度为每小时４０公里。
+盾: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">虽然也会飞行，但是似乎更擅长在地面上捕捉猎物。

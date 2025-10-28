@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">与饭匙蛇是死对头。一旦遇到，就会立刻张开前脚的爪子来威吓对方。
+紫: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">一遇上饭匙蛇，体毛就会竖立起来，并摆出攻击的架势。锐利的爪子是它最大的武器。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-虫" style="background: #FFF; border-width: 1px;">从化石复原而来的宝可梦。曾经生活在大约１亿年前的大海，用２只爪子捕捉猎物。
+盾: <td class="at-l roundy b-虫" style="background: #FFF; border-width: 1px;">会把８根翅膀当做船桨划水，并且游泳的速度相当快。是虫宝可梦的一种祖先。

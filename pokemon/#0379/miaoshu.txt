@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-钢" style="background: #FFF; border-width: 1px;">虽然也拥有能伸能缩的柔软性，但它其实是由比任何金属都要结实的神秘物质构成的。
+盾: <td class="at-l roundy bd-钢" style="background: #FFF; border-width: 1px;">据说诞生于地幔之中，在距今约１万年前现身于地面之上。

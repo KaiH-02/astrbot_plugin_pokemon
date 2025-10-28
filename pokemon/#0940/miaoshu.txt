@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">当翅膀的骨头受到风吹时，就能制造电力。会冲进海里让猎物触电后将其捕获。
+紫: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">在海岸的悬崖上筑巢。它的巢具有在嘴里蹦跳的神奇口感，因此是受欢迎的珍味佳肴。

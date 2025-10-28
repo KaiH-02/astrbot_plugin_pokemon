@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">沐浴在太阳下越久，体内的辣味成分就会变得越多，招式也会变得越来越辣。
+紫: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">帕底亚的当地特色菜会用热辣娃掉落的门牙来做料理，因此味道极其辛辣。

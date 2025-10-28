@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">肺和心脏增加至３个。虽然比嘟嘟跑得慢，但能够长时间持续奔跑。
+紫: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">脖子最粗，力量最强的脑袋会作为首领掌握身体的主导权。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">如果小铲子弄丢了，就会插上树枝之类的来作为代替，好让它在找到新铲子前分散注意力。
+紫: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">会用沙子攻击猎物的眼睛后趁机接近，但却总是因为行动缓慢而让猎物逃走。

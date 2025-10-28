@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">把小型宝可梦放进鸟嘴里飞翔的空中快递员。会浮在海上让翅膀休息。
+紫: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">把孩子放进鸟嘴里保护。风平浪静的日子会浮在海面上小憩。

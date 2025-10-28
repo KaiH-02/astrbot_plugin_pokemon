@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">用颈部的爪子抓住猎物后，会直接将对方摔向地面，然后将带毒的尖刺猛戳进去。
+盾: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">会和焚焰蚣激烈地争夺领地。输掉的那一方会成为另一方的猎物。

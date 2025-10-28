@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-虫" style="background: #FFF; border-width: 1px;">靠储存在体内的可燃气体来发热。热度最高的是腹部的黄色部分。
+盾: <td class="at-l roundy b-虫" style="background: #FFF; border-width: 1px;">会用滚烫的身体勒紧猎物，等到烤得恰到好处之时，就把它们大口大口地吃掉。

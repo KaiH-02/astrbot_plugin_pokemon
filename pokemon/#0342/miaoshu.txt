@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-恶" style="background: #FFF; border-width: 1px;">好战的宝可梦，会用钳子把自己领地里的所有宝可梦夹住后扔飞出去！
+紫: <td class="at-l roundy b-恶" style="background: #FFF; border-width: 1px;">不停挥舞自己巨大的钳子，是个性格粗暴的家伙。被认为是很难培育的宝可梦。

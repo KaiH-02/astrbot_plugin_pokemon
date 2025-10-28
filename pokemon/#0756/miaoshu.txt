@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-妖精" style="background: #FFF; border-width: 1px;">用孢子闪烁着的光吸引猎物，让对方睡着。会从指尖吸收精气。
+盾: <td class="at-l roundy b-妖精" style="background: #FFF; border-width: 1px;">如果大半夜在森林的深处看见光亮，记住千万不要接近。灯罩夜菇会让你睡着的。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">身轻如燕的宝可梦。为了不点燃附近的东西，会先灭掉屁股上的火焰再睡觉。
+紫: <td class="at-l roundy bd-火" style="background: #FFF; border-width: 1px;">腹部产生的瓦斯在屁屁燃烧着。身体状况不好的话，火焰会变弱。

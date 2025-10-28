@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">会出现在人类生活的地方。一旦撒出饲料就会有好几百只豆豆鸽聚集而来，千万要小心。
+盾: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">虽然既健忘又不太聪明，因为性格认真且容易亲近人，所以受到了许多训练家的喜爱。

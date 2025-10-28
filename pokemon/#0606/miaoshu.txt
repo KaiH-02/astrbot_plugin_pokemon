@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">如果大宇怪出现在牧场里，那么就会有１只毛毛角羊在不知不觉间消失。
+盾: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">能控制对方的记忆。经常有人看到它在麦田的上方徘徊。

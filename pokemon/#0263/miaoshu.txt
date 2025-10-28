@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">会用背上的硬毛摩擦树木，留下代表自己地盘的标记。性情比伽勒尔的蛇纹熊温驯。<hr />一直在奔跑，永远静不下来。如果发现了其他的宝可梦，就会故意撞上去挑起事端。<small>（伽勒尔的样子）</small>
+盾: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">伽勒尔的蛇纹熊适应了其他地区环境后的样子。十分擅长找东西。<hr />这似乎是蛇纹熊最古老的样子。会之字形乱走，把周围弄得一团糟。<small>（伽勒尔的样子）</small>

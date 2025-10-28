@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">白天总是精力充沛，随心所欲地到处活动，但太阳下山后却一动不动。
+紫: <td class="at-l roundy bd-草" style="background: #FFF; border-width: 1px;">由于要把沐浴到的阳光转换成能量，因此白天总是面朝着太阳的方向。

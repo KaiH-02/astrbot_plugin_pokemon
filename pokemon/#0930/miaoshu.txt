@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-一般" style="background: #FFF; border-width: 1px;">性情温和，慈悲为怀。会把营养丰富且美味可口的油分享给虚弱的宝可梦。
+紫: <td class="at-l roundy b-一般" style="background: #FFF; border-width: 1px;">会以连岩石都能粉碎的力道把香醇浓郁的油发射出去，击退敌人。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">会将猎物撕裂并吸取体液。被它丢弃的残骸会成为其他宝可梦的食物。
+盾: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">灭绝的原因尚不明确。曾经栖息在温暖的大海，是性格残暴的古代宝可梦。

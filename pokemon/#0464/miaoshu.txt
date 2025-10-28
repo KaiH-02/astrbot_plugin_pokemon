@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">当遇到火山爆发时，能依靠坚固的护具保护自己。会从手掌的洞里射出圆形岩石。
+紫: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">虽然脑比钻角犀兽还小，但能把相对应的那部分能量全都用在战斗上，因此很强。

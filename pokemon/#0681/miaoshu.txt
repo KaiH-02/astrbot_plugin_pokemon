@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-幽靈" style="background: #FFF; border-width: 1px;">处于防御状态时，会用钢之身体和灵力的屏障来减弱一切的攻击。<small>（盾牌形态）</small><hr />特别强化了攻击的状态。会运用钢铁的重量和强度来击碎对手。<small>（刀剑形态）</small>
+盾: <td class="at-l roundy b-幽靈" style="background: #FFF; border-width: 1px;">坚盾剑怪曾经用强大的灵力控制人和宝可梦，建立了适合自己生活的国家。<small>（盾牌形态）</small><hr />虽然带着坚盾剑怪的国王曾经支配了整个国家，最后却被它吸走了精气，国家也灭亡了。<small>（刀剑形态）</small>

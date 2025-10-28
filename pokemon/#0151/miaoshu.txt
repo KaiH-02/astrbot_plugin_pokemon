@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">许多人认为它是所有宝可梦的祖先。有着很高的智力，能够使用一切的招式。
+盾: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">虽然被人们视为已经灭绝，目击到这只幻之宝可梦的传闻依然接连不断。

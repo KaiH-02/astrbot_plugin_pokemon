@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">铁的身体看上去既结实又沉重，但其实又薄又轻，所以能以时速３００公里的速度飞行。
+紫: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">掉落的羽毛又薄又锐利，据说曾经还被当成刀来使用。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">似乎会为了积蓄力量而在深深的海底沉睡。据说醒来时会刮起龙卷风。
+紫: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">据说它会沉睡在任何生物都无法潜到的深海底部积蓄力量。

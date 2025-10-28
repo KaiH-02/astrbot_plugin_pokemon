@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-龙" style="background: #FFF; border-width: 1px;">头上的鳞片攻守兼备，即使面对强敌也会正面迎上，勇敢对抗。
+紫: <td class="at-l roundy bd-龙" style="background: #FFF; border-width: 1px;">通过敲击鳞片的声音来和伙伴交流。聚在一起时就会非常吵。

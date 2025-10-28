@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">以庞大的群体在山野间飞来飞去，追捕虫宝可梦。叫声非常吵闹。
+紫: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">会成群结队来弥补单枪匹马的弱小，然而群体一旦变大又会起争执。

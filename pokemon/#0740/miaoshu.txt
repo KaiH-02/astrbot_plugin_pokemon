@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-冰" style="background: #FFF; border-width: 1px;">掉落的钳子十分美味。还有训练家会特意带着爱吃豚到山里找它。
+紫: <td class="at-l roundy b-冰" style="background: #FFF; border-width: 1px;">拳击虽强，动作却慢。会从口里喷出结冰的泡沫来封住对手的行动。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-幽靈" style="background: #FFF; border-width: 1px;">进化之后变成了双胞胎。用互相摩擦剑刃发出的金属音来威吓对手。
+盾: <td class="at-l roundy b-幽靈" style="background: #FFF; border-width: 1px;">２把剑会用令人眼花缭乱的速度不断交替攻击和防御，借以制服猎物。

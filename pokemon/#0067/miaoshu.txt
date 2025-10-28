@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">因为肉体非常强韧，所以戴着力量限制腰带来控制力量。
+盾: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">有着不会疲劳的强韧肉体。会去帮助人类完成例如搬运沉重行李之类的工作。

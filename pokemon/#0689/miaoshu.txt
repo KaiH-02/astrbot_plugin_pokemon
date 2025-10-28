@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">７只龟脚脚组成了１只龟足巨铠的身体。由头部对手脚发号施令。
+盾: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">用手掌上的眼珠来观察前后左右的状况。遇上危机时手脚会自己动起来打倒对手。

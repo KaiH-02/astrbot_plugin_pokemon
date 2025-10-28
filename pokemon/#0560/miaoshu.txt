@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">会成群结队地击垮进入自己地盘的对手。能从口中喷出酸性的体液。
+紫: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">性格粗鲁，但是对于自己的家族、群体的伙伴和领地，非常重视。

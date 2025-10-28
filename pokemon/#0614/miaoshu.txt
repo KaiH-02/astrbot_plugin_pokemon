@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-冰" style="background: #FFF; border-width: 1px;">性情凶猛的肉食性宝可梦。一旦捕到猎物就会吐出寒气来把猎物冻结起来保存。
+紫: <td class="at-l roundy bd-冰" style="background: #FFF; border-width: 1px;">在北国拥有白色恶魔之称，被当地人畏惧。会用带有寒气的爪和牙来袭击猎物。

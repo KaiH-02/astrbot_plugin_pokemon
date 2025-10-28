@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-冰" style="background: #FFF; border-width: 1px;">虽然拥有凌驾于莱希拉姆和捷克罗姆之上的力量，但是那力量已被极低温冷气封印住了。<hr />吸收了与自己拥有相同基因的莱希拉姆，因此能使用火与冰的能量。<small>（焰白酋雷姆）</small><hr />传说它是为了保护宝可梦与人类之间那将在未来实现的理想世界而战斗。<small>（暗黑酋雷姆）</small>
+盾: <td class="at-l roundy b-冰" style="background: #FFF; border-width: 1px;">为了稳定细胞组织，它似乎用自己制造出的冷气冰冻着身体。<hr />已经看出宝可梦和人类之间的真实世界将会到来，它试图去保护这样的未来。<small>（焰白酋雷姆）</small><hr />吸收了与自己拥有相同基因的捷克罗姆，因此能使用电与冰的能量。<small>（暗黑酋雷姆）</small>

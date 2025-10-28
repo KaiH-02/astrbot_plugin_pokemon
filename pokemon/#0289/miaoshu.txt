@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">虽然是世界上最吊儿郎当的宝可梦，但能通过把积蓄的能量一次放出，从而发挥出惊人的力量。
+紫: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">平时都是躺着生活。等到周围的草都吃光后，才会翻身移动到别处。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">会将翅膀拿着的茎状植物当成剑一般去劈砍对手。在非常时期会拿它当作食物。<hr />生活在伽勒尔的大葱鸭挥舞着又粗又壮的大葱，是英勇奋战的战士。<small>（伽勒尔的樣子）
+盾: <td class="at-l roundy b-飞行" style="background: #FFF; border-width: 1px;">用植物的茎来战斗。茎的挥舞方式存在着好几种不同的流派。<hr />在不断活用又粗又长的伽勒尔大葱的过程中，大葱鸭演化成了独特的样子。<small>（伽勒尔的樣子）

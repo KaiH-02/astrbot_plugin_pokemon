@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">一整天都在觅食。明明拥有优秀的嗅觉，却只用来寻找食物。
+紫: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">只吃精挑细选过的食物。虫宝可梦很讨厌它身上散发的那种仿佛香草的气味。

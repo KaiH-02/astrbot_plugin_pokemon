@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">月亮的盈缺似乎会影响它力量的增减。每到满月之夜就会变得活跃。
+盾: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">第一次发现它是在４０年前陨石坠落的地方。只要注视敌人就能使其入睡。

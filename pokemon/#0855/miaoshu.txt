@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-幽灵" style="background: #FFF; border-width: 1px;">由红茶组成的身体风味独特又不失美味，但饮用过量可能会致死。<small>（赝品形态）</small><hr />不管住在什么茶壶里，对它都不会有影响。但原本的红茶却似乎会给它的性情带来变化。<small>（真品形态）</small>
+紫: <td class="at-l roundy bd-幽灵" style="background: #FFF; border-width: 1px;">会潜入茶壶里，然后把自己倒进喝到一半的红茶里来增加份量。<small>（赝品形态）</small><hr />虽然喝下它会有危险，但味道很好。不怕危险的美食家们每天都喝怖思壶。<small>（真品形态）</small>

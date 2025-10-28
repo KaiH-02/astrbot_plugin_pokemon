@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">当它开始喝水就代表危险了。它会挥洒长满全身的毒针，然后朝对手发动袭击。<hr />栖息在寒冷地区的水边。比起其他地区的千针鱼，它的毒针更粗更短。<small>（洗翠的样子）</small>
+紫: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">资深的渔夫说道，在它刚刚射出毒针后的毫无防备的状态时，就是捕捉它的大好机会。<hr />会从食物摄取毒素。突显紫色的针是它充满剧毒的证据。<small>（洗翠的样子）</small>

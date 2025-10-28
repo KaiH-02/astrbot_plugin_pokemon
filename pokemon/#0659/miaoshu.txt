@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">擅长用耳朵挖洞。只需一个晚上就能挖出深至地下１０米的巢穴。
+盾: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">对危险很敏感。只要听到钢铠鸦拍打翅膀的声音，就会马上挖洞钻进地下藏身。

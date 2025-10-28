@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">为了能立刻适应环境的变化，这种宝可梦蕴含着多种进化的可能性。
+紫: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">拥有不规则的基因。石头散发出的射线会让它的身体发生突变。

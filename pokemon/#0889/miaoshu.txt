@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">与众人之王协力拯救了伽勒尔的宝可梦。吸收金属来进行战斗。<small>（百战勇者）</small><hr />能够反弹一切的攻击，因此被称为格斗王之盾，受到人们的畏惧与尊崇。<small>（盾之王）</small>
+盾: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">以石像般的姿态陷入长久沉眠的宝可梦。几乎就要被人们所遗忘。<small>（百战勇者）</small><hr />全副武装的样子。即使是极巨化宝可梦的攻击也能轻易抵挡。<small>（盾之王）</small>

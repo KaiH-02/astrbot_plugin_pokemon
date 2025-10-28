@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">抢走小嘴蜗的壳，将自己全副武装。在伽勒尔地区，骑士蜗牛非常受到人们喜爱。
+盾: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">会举起长矛突击敌人。有一幅名画描绘着它和葱游兵决斗的场景。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">为了胜利会不择手段。看准敌人疏忽的时机，用前脚上的小爪子解决对方。
+盾: <td class="at-l roundy b-水" style="background: #FFF; border-width: 1px;">生活在海底的洞窟或沉船里。会去和八爪武师决战，输掉的一方便会成为对方的食物。

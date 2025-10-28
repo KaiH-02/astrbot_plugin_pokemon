@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">由特殊金属构成的身体如经过镜面加工般光滑，不易受损且重量轻。
+紫: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">金属的身体虽然坚固，但由于会封闭热量，因此会从尾巴缝隙排热。

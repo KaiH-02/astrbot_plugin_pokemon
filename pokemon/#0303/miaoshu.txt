@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-妖精" style="background: #FFF; border-width: 1px;">会用温顺的长相让对手大意，然后再用大颚一口咬住对手。咬住后就绝不会松口。
+盾: <td class="at-l roundy b-妖精" style="background: #FFF; border-width: 1px;">大嘴娃能用自己那由钢角变化而成的巨大颚部将对手一口紧紧咬住。

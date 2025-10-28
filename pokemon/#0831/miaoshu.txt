@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">卷卷的体毛弹性十足。就算从悬崖上掉下去，也不会受伤。
+盾: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">要是身上的毛长得太长就会不能动弹。用毛辫羊的体毛织成的布结实得让人吃惊。

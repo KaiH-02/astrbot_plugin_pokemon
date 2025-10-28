@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-虫" style="background: #FFF; border-width: 1px;">将自己的身体埋在沙子里，一声不响地等待猎物。祖先和烧火蚣的祖先是近亲。
+盾: <td class="at-l roundy b-虫" style="background: #FFF; border-width: 1px;">用尾巴上带毒的钩爪袭击对手。一旦被夹住，毒素就会扩散开来，导致全身无法动弹。

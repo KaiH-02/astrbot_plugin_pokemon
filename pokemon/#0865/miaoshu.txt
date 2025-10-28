@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">只有经历过无数战斗的大葱鸭才能进化成这个样子。当大葱枯萎了就会离开战场。
+盾: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">会用坚硬的葱叶抵挡攻击，接着用锋利的茎反击。它的葱既是武器也是食材。

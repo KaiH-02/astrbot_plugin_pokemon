@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">会用能够刺穿铁板的锐利尖角在撞击敌人的同时攻击对方。
+盾: <td class="at-l roundy b-岩石" style="background: #FFF; border-width: 1px;">很久以前，有位国王由于希望像波士可多拉一样强大而戴上了模仿它的头部制成的头盔。

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">用左右的组件放出的电磁波来屏蔽重力，使自己浮在空中。
+紫: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">会浮在空中移动，并从左右的组件里发射电磁波什么的。

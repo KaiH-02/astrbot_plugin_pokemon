@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-妖精" style="background: #FFF; border-width: 1px;">这只宝可梦与某本书中出现的一种叫振翼发的生物有着相似的特征。
+紫: <td class="at-l roundy b-妖精" style="background: #FFF; border-width: 1px;">它只有特征的部分与超自然杂志曾报道的翼龙的幽灵相似。

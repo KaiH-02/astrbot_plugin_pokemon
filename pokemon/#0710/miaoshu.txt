@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">在这个世界游荡的灵魂会被装到南瓜精的身体里，启程前往另一个世界。<small>（普通尺寸）</small><hr />小尺寸的南瓜精喜欢把小孩子的灵魂带往另一个世界。<small>（小尺寸）</small><hr />大尺寸的南瓜精喜欢把大人的灵魂带往另一个世界。<small>（大尺寸）</small><hr />特大尺寸的南瓜精特别喜欢身形壮硕的人类的灵魂。<small>（特大尺寸）</small>
+盾: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">南瓜的洞里发出的光会催眠并控制看到它的人和宝可梦。<small>（普通尺寸）</small><hr />据说是因为生活在游荡的灵魂不太多的地方，所以身体变小了。<small>（小尺寸）</small><hr />据说是因为生活在游荡的灵魂比较多的地方，所以身体变大了。<small>（大尺寸）</small><hr />据说是因为生活在游荡的灵魂特别多的地方，所以身体变得特别大。<small>（特大尺寸）</small>

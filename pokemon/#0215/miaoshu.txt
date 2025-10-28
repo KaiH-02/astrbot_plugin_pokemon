@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-冰" style="background: #FFF; border-width: 1px;">潜藏在黑暗中让自己不显眼，然后对猎物展开袭击，是非常狡猾的宝可梦。
+紫: <td class="at-l roundy b-冰" style="background: #FFF; border-width: 1px;">会施展团队合作，一只负责引开双亲，另一只负责偷走蛋。是非常狡猾的宝可梦。

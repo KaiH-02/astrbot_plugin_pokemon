@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">会击落树上的树果来吃。同时进行训练和觅食，可谓是一举两得。
+紫: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">钳子即使脱落也会马上长出来。外壳可以提取出美味的汤头，是很受欢迎的海鲜炖饭食材。

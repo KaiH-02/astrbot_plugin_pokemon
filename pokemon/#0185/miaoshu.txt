@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-岩石" style="background: #FFF; border-width: 1px;">总是伪装成树的样子。身体构造比起植物来，好像更接近石头或岩石一类的东西。
+紫: <td class="at-l roundy bd-岩石" style="background: #FFF; border-width: 1px;">为了不受到攻击而一直模仿成树的样子。但因为怕水，所以只要下雨就会逃得无影无踪。

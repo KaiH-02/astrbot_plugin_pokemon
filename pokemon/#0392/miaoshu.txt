@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">用速度玩弄对手。会使用手脚并用的独特战斗方式。
+紫: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">会使用手脚缠绕着火焰的独特格斗技，无论什么样的对手都会勇敢对抗。

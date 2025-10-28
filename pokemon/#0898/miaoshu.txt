@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">拥有治愈与恩泽之力，满腹慈爱之心的宝可梦。在很久以前曾统治伽勒尔。<hr />据说它虽然对挡路之徒手下毫不留情，但在战斗结束后却会不计前嫌地帮敌人疗伤。<small>（骑白马的样子）</small><hr />
+盾: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">曾经在很久以前统治着伽勒尔的传说之王。拥有治愈心灵和让草木发芽的能力。<hr />据说它用一个晚上把广阔的森林和栖息在其中的生物转移到了其他的地方。<small>（骑白马的样子）</small><hr />

@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-龙" style="background: #FFF; border-width: 1px;">牙齿一旦折断就不会再次生长。因此除了关键时刻之外，它都会避免使用牙齿。
+紫: <td class="at-l roundy bd-龙" style="background: #FFF; border-width: 1px;">会使用粗壮的牙齿利落地分解猎物，然后把当下要吃的份和存粮的份分开。

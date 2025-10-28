@@ -1,0 +1,2 @@
+晶灿钻石: <td class="at-l roundy bd-虫" style="background: #FFF; border-width: 1px;">为了不掉下来，它将身上伸出的丝线缠在树枝上以固定自身。然后一动不动地等待进化。
+明亮珍珠: <td class="at-l roundy bd-虫" style="background: #FFF; border-width: 1px;">会喝丝线上挂着的朝露，持续等待进化的那一刻。坚硬的茧能够防御攻击。

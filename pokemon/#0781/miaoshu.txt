@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">在海底飘荡的海藻吸收了沉船的零件后转生而成的幽灵宝可梦。
+盾: <td class="at-l roundy b-草" style="background: #FFF; border-width: 1px;">把锚抛到海里，伏击猎物。会去捕捉巨大的吼鲸王，吸取它们的精气。

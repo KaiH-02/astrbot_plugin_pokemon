@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">性格温柔的宝可梦，会生出营养丰富的蛋分给受伤的宝可梦和人类。
+紫: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">不想让自己带着的蛋被打破，走起路来小心谨慎。然而逃跑时却是极为快速。

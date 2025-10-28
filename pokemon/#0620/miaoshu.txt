@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">用奇妙的声音叫唤的话，就危险了。它会展开飞快的踢和劈来连续攻击。
+紫: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">双臂上的体毛使用得像鞭子一样熟练。一旦开始连续攻击，谁也无法阻止。

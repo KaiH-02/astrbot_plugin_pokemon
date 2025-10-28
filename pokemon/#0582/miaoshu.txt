@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-冰" style="background: #FFF; border-width: 1px;">无法在炎热的地方生存。会吐出冷气来降雪，然后窝在积雪里睡觉。
+盾: <td class="at-l roundy bd-冰" style="background: #FFF; border-width: 1px;">据说它是从冰柱中诞生的。为了能让自己生活得更舒适，会吐出零下５０度的冷气冻住四周。

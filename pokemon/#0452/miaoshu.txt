@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-恶" style="background: #FFF; border-width: 1px;">虽然拥有剧毒，但只有在极少数的情况下才会使用。会用能敲烂汽车的怪力乱打一通。
+盾: <td class="at-l roundy b-恶" style="background: #FFF; border-width: 1px;">虽然狰狞凶猛到被人们称为沙之恶魔，但在河马兽面前却表现得低调温顺。

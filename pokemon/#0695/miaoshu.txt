@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-一般" style="background: #FFF; border-width: 1px;">在如今已灭亡的沙漠之国曾经是人们珍视的对象。和财宝一起来到了伽勒尔地区。
+盾: <td class="at-l roundy b-一般" style="background: #FFF; border-width: 1px;">如果展开颈伞沐浴阳光，单凭１只光电伞蜥就能制造出大城市所需的电力。

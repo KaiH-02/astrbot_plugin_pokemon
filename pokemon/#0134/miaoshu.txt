@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">虽然栖息在水边，但由于尾巴上有像鱼的鳍，因此也有人会把它错认为人鱼。
+紫: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">身体细胞的结构与水分子相似，因此当它与水融为一体时，就会看不见它的身影。

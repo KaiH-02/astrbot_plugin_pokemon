@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">以柔软的身体闪避攻击，同时冲向对手的怀里，然后用带毒的尖刺猛戳。
+紫: <td class="at-l roundy b-格斗" style="background: #FFF; border-width: 1px;">喉咙里带有毒囊。如果从喉咙发出声响，储存的毒素会被炼制得更强劲。

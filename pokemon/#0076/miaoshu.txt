@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">被如岩盘般坚硬的壳包裹着。１年蜕皮１次来变大。<hr />个性顽固且难以相处。如果它不高兴了，就会全身放电，并以雷鸣般的声音吼叫。<small>（阿羅拉的樣子）</small>
+紫: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">会故意让自己的身体爆炸，再借助爆炸的力量来飞跃于山与山之间。<hr />发射出带着电的岩石。哪怕没有命中，只是擦到，对手也会麻痹而失去意识。<small>（阿羅拉的樣子）</small>

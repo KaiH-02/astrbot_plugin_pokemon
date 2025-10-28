@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">栖息于温暖的浅滩。遇到敌人时，会从嘴里吐出内脏来攻击对方。
+盾: <td class="at-l roundy bd-水" style="background: #FFF; border-width: 1px;">覆盖着皮肤的粘液具有出众的保湿效果，即使在陆地上待好几天也不会干掉。

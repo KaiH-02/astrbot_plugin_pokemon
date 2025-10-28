@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-飛行" style="background: #FFF; border-width: 1px;">它的飞行能力数一数二。能够抓着１００公斤以上的猎物轻轻松松地飞来飞去。
+紫: <td class="at-l roundy b-飛行" style="background: #FFF; border-width: 1px;">一旦兴奋就会从羽毛的空隙间喷出火花。它的羽毛不会烧焦，因此会被当成防火材料使用。

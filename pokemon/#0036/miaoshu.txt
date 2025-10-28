@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-妖精" style="background: #FFF; border-width: 1px;">妖精的一种，不喜欢被人看见自己的身影。据说生活在幽静的深山里。
+紫: <td class="at-l roundy bd-妖精" style="background: #FFF; border-width: 1px;">耳朵非常好，连１公里外针落地的声音都能听得一清二楚。

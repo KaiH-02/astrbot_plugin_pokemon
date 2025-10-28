@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">当它全身放出猛烈的光芒，变成如同太阳一般的身姿时，便会抹去黑暗，照亮世界。
+盾: <td class="at-l roundy b-钢" style="background: #FFF; border-width: 1px;">曾经被称为吞食太阳之兽。能释放出无尽的光能。

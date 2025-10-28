@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">从遥远的过去开始就作为能召唤雨云的宝可梦被供奉着。时不时会被埋入地下。
+紫: <td class="at-l roundy b-超能力" style="background: #FFF; border-width: 1px;">打开通往其他世界的洞，然后就会从那里降下雨来。因此被叫做丰收之神。

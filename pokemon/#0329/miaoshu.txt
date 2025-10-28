@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">还不发达的翅膀，比起飞行，反而更多地用于通过摩擦产生超音波攻击敌人。
+紫: <td class="at-l roundy b-龙" style="background: #FFF; border-width: 1px;">会剧烈地振动翅膀来产生超音波。能用消化液来溶化昏迷的猎物。

@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">以前的人们曾利用爆音怪发出的巨响，与相隔遥远的城镇居民联系。
+盾: <td class="at-l roundy bd-一般" style="background: #FFF; border-width: 1px;">它不仅仅会大喊大叫。为了和伙伴相互传情达意，它会从身体的洞里发出各种各样的音色。

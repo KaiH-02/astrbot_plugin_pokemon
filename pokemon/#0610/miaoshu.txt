@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-龙" style="background: #FFF; border-width: 1px;">居住在建造于地面的巢穴。很久以前的人们曾用它的牙齿来代替菜刀。
+紫: <td class="at-l roundy bd-龙" style="background: #FFF; border-width: 1px;">如果在岩石或树木上发现了独特的齿痕，牙牙一定就栖息在那附近。

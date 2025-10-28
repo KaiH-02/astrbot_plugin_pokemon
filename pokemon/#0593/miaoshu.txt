@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy b-幽灵" style="background: #FFF; border-width: 1px;">身体的绝大部分都由与海水相同的成分组成。会把沉船当成自己的城堡。
+盾: <td class="at-l roundy b-幽灵" style="background: #FFF; border-width: 1px;">每到满月时，胖嘟嘟会成群结队地来到海面上。这么做是为了等待猎物上门。

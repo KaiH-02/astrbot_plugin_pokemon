@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-虫" style="background: #FFF; border-width: 1px;">总是孜孜不倦地收集情报，所以头脑相当地聪明，但力量方面就差了一些。
+盾: <td class="at-l roundy bd-虫" style="background: #FFF; border-width: 1px;">经常出现在田地里的宝可梦。会通过长在身体上的毛来感应周围发生的事。

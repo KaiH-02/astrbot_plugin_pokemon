@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">把小型宝可梦吸进由沙子构成的身体里，然后任意吸取对方的精气，是非常恐怖的宝可梦。
+紫: <td class="at-l roundy b-地面" style="background: #FFF; border-width: 1px;">会把对手的生命能量吸个精光。然后从手臂的凹陷处把骸骨发射出去。

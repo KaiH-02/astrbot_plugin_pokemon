@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">不擅长存储电力。只要受到什么惊吓，就会立马放电。
+紫: <td class="at-l roundy bd-电" style="background: #FFF; border-width: 1px;">虽然很可爱，但如果一起生活的话，就必须有被电击电得麻麻的觉悟。

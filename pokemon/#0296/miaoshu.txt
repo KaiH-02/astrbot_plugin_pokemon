@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">在反复进行严格训练的过程中会逐渐变强。该宝可梦很有毅力，能承受任何攻击。
+紫: <td class="at-l roundy bd-格斗" style="background: #FFF; border-width: 1px;">会不断地撞击大树来锻炼强韧的身躯和不气馁的心。

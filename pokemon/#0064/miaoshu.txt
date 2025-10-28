@@ -1,0 +1,2 @@
+劍: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">用精神力量浮在空中睡觉。会把弹力十足的尾巴当成枕头来用。
+盾: <td class="at-l roundy bd-超能力" style="background: #FFF; border-width: 1px;">念力的威力大得惊人。会把精神力量储存在额头的星星里，以备进化之需。

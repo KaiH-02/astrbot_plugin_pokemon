@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-冰" style="background: #FFF; border-width: 1px;">刺甲贝栖息在激流涌动的海里，它壳上的刺又大又尖锐。
+紫: <td class="at-l roundy b-冰" style="background: #FFF; border-width: 1px;">一旦遭受攻击，外壳的刺就会接二连三地飞出来，内部的真面目无人知晓。

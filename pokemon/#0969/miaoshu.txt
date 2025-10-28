@@ -1,0 +1,2 @@
+朱: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">从洞窟的壁上吸取营养。包覆在身上的花瓣是用毒所凝聚的结晶做成的。
+紫: <td class="at-l roundy b-毒" style="background: #FFF; border-width: 1px;">成分为毒的结晶看起来就像是花瓣。会像撒花粉一样撒出毒粉来保护自身安全。
